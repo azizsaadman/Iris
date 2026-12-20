@@ -1,0 +1,3001 @@
+Sepal Length (cm),sepal_width,PetalLength,petal width cm,Species
+5.7,3.7,1.6,0.4,setosa
+4.8,3.2,-1.0,0.3,setosa
+6.4,3.1,5.4,2.0,virginica 
+6.3,2.9,4.6,1.4,versicolo
+54.0,3.5,1.5,0.3,setosa 
+42.0,"3,2",12.0,0.2,Iris-setosa
+5.1,3.5,1.4,0.2,setos
+7.1,3.1,5.6,2.1,virginica
+4.8,3.6,1.2,0.2,satosa
+N/A,3.0,5.5,22.0,virginica
+6.1,2.7,3.9,1.2,varsicolor
+6.6,2.9,5.3,2.1,virginica
+5.7,2.8,4.2,1.3,versicolor
+6.9,3.1,4.2,1.3,Versicolor
+5.6,2.6,3.6,1.1,Versicolor
+7.1,3.4,6.0,2.8,virginica
+7.5,3.2,5.7,2.2,virginica
+6.6,3.0,5.2,2.2,virginic
+6.3,3.1,5.0,1.6,versicolor
+6.6,3.2,5.5,1.9,virginica
+-,3.2,1.7,0.1,setosa
+5.2,3.3,1.1,0.3,Setosa
+5.1,2.9,1.4,0.1,setosa
+6.4,3.0,4.7,-,versicolor 
+4.9,"3,0",0.0,0.3,setosa
+6.4,2.8,5.1,1.9,virginica
+6.2,2.8,5.5,1.7,Virginica
+5.0,3.9,1.6,N/A,Iris-setosa
+5.5,4.0,1.5,0.3,setosa 
+5.7,3.3,5.3,2.0, virginica 
+5.5,2.5,4.0,1.3,versicolor
+5.1,3.1,1.4,0.2,setosa
+4.6,3.2,1.5,0.1,setosa
+4.9,"3,3",1.7,0.2,setosa
+4.6,3.0,?,0.2,setosa
+5.8,4.5,1.7,0.4,setosa
+5.3,3.5,1.6,0.3,setosa
+6.3,3.2,5.5,2.2,Iris Virginica
+6.9,2.4,6.3,1.9,virginica
+6.3,3.1,53.0,1.7,Iris-virginica
+5.0,2.4,4.2,1.3,Iris-Versicolor
+5.2,2.7,3.9,1.3,versicolor
+5.8,4.1,1.5,0.3,setosa
+6.8,3.8,5.7,?, virginica 
+6.2,3.2,4.5,1.6,Iris Versicolor
+4.9,31.0,1.4,0.3,setosa
+7.5,N/A,5.9,2.2,virginica
+6.4,3.2,5.6,2.3,Iris-Virginica
+5.3,2.0,4.0,1.2,versicolor
+6.9,2.6,6.5,,Iris-Virginica
+-,2.9,5.0,1.5,versicolor
+5.5,,3.4,1.4,VERSICOLOR
+6.0,3.3,4.7,1.8,versicolor
+5.5,2.6,4.6,1.6,VIRGINICA
+null,2.7,3.7,1.4,Iris Versicolor
+4.1,2.9,1.2,0.3,SETOSA
+5.5,2.3,3.6,1.1,Iris-Versicolor
+5.6,3.5,1.7,0.3,Iris-Setosa
+5.4,2.6,4.6,1.5,versicolor
+6.3,3.0,4.7,1.5,versicolor
+"7,3",3.4,6.1,2.3,Iris-Virginica
+6.8,3.2,5.7,1.9,virginica 
+5.7,4.4,1.5,0.3,setosa
+5.7,2.7,3.9,1.2,versicolor
+6.2,99.9,5.6,1.4,Iris-virginica
+8.2,3.5,6.7,2.9,Iris-virginica
+7.1,3.0,5.8,2.4,virginica
+6.9,2.9,5.7,1.9, virginica 
+7.2,3.2,5.8,2.1,Iris Virginica
+5.2,null,1.6,0.1,setosa
+4.8,3.4,1.5,0.3,setosa
+4.8,2.8,3.5,1.2,VERSICOLOR
+5.0,3.2,1.4,0.1,setosa
+6.4,2.9,4.3,1.3,VERSICOLOR
+5.0,3.3,1.5,0.2,setosa
+6.1,2.5,3.9,1.1, versicolor 
+"6,0",2.9,4.4,1.4,versicolor
+4.6,3.0,1.6,0.3,setosa
+6.8,3.0,5.3,2.1,virginica
+5.5,3.8,1.4,0.3, setosa 
+7.1,3.5,5.6,1.7,versicolor
+6.4,2.7,3.9,1.2,versicolor
+5.3,2.3,3.9,1.3,versicolor
+null,2.9,5.3,1.7,VIRGINICA
+6.7,2.8,4.2,1.3,Iris-versicolor
+5.3,3.8,1.6,0.2,Setosa
+5.1,3.5,1.4,0.1,setosa
+3.9,2.5,1.3,0.2,setosa
+6.2,2.7,5.7,1.9,Iris-virginica
+5.2,"3,5",1.7,0.3,setosa
+5.7,2.8,3.8,1.3,versicolor
+4.8,2.1,3.4,1.0,Iris-Versicolor
+6.9,2.9,4.7 cm,1.4,versicolor
+5.8,2.9,4.7,1.9,virginica
+6.7,3.1,5.8,2.5,Iris Virginica
+7.7,3.2,6.4,2.4,virginica 
+7.3,2.6,6.4,1.8,virginica
+5.5,4.3,1.4,0.2,setosa
+999.0,2.7,5.1,1.6,virginica 
+6.4,2.9,4.4,0.9,versicolor
+5.1,3.5,1.4,-5.2,setosa 
+6.6,2.9,5.6,1.9,virginica
+5.6,31.0,3.8,1.3,versicolor
+5.2,4.0,1.4,0.2,Iris Setosa
+5.0,3.6,1.4,0.2,
+6.3,3.1,5.1,1.6,versicolor
+5.4,3.5,1.7,0.3,setosa
+5.4,3.6,1.4,0.4,Iris Setosa
+6.6,?,5.3,2.5,virginica
+5.3,3.7,"1,4",0.1,setosa
+4.7,3.7,1.4,0.3,setosa
+6.0,3.3,5.4,2.3, virginica 
+6.9,3.1,58.0,2.1,virginica
+6.0,2.3,5.0,1.9,virginica
+7.0,2.7,,1.8,virginica
+5.2,3.9,1.5,0.3,setosa
+5.3,3.7,1.5,0.3,setos
+4.9,3.2,1.4,0.2,setosa
+5.4,3.8,1.2,0.3,setosa
+6.4,2.6,4.4,1.3,versicolor
+6.0,2.8,-,"1,4",versicolor
+6.5,3.0,4.7,1.6,versicolor 
+6.4,3.0,5.8,1.9, virginica 
+6.2,3.1,5.1,1.8,versicolo
+6.0,-,5.3,,virginica
+5.8,4.1,1.5,0.3,setosa
+5.6,3.0,4.0,1.2,versicolor
+5.1,0.0,1.7,0.4, setosa 
+5.2,2.5,3.6,1.2,Iris-Versicolor
+5.2,,1.5,0.1,setos
+7.2,2.9,5.9,1.7,virginica
+5.2,3.7,1.4,0.1,
+5.0,3.6,1.5,0.3,setosa
+6.0,2.9,4.2,1.5,versicolor
+-,2.8,3.9,1.3,versicolor
+?,3.8,"1,4",0.3,setosa
+7.0,2.8,4.6,1.4,versicolor 
+5.4,4.0,1.5,0.1,setosa
+4.9,3.3, cm,0.2,Iris Setosa
+4.9,3.6,1.4,0.4,setosa
+4.4,2.3,3.3,1.0,Iris-versicolor
+5.1,2.6,3.7,1.3,versicolor 
+4.9,3.2,1.3,0.3,satosa
+6.0,2.8,4.2,1.5,VERSICOLOR
+5.2,2.5,3.8,1.0,VERSICOLOR
+"5,9",2.5,4.1,1.1,versicolor
+7.0,3.0,6.1,1.9,virginica
+5.7,3.4,4.5,1.8,Iris-Virginica
+5.2,3.8,1.8,0.2,setosa
+5.2,3.9,1.7,0.2,Iris Setosa
+7.6,3.4,6.6,N/A,virginica
+7.2,3.2,6.2,1.9,virginica
+5.2,3.4,1.2,0.2,satosa
+4.6,"2,7",1.4,0.3,setosa
+5.8,2.5,null,1.0,versicolor
+"5,4",3.7,1.6,0.4,setosa
+6.8,2.9,4.7,1.4,versicolo
+4.8,3.4,1.7,0.3,satosa
+5.7,2.7,999.0,1.3,versicolor
+6.0,3.0,4.3,1.4,varsicolor
+7.7,2.9,6.3,1.7,Iris Virginica
+7.2,3.1,5.5,2.2, virginica 
+4.9,3.0,1.4,0.3, setosa 
+6.5,2.5,5.5,2.0,Iris-Virginica
+8.2,4.0,"6,6",2.4,virginica
+5.7,2.9,4.3,1.4,Iris Versicolor
+5.2,3.5,1.4,0.2,setosa
+6.2,2.7,4.3,1.2,versicolor
+4.5,2.9,1.5,0.4, setosa 
+6.8,3.1,5.8,2.1,virginica
+999.0,3.6,1.6,0.3,setosa
+5.7,2.9,4.1,999.0, versicolor 
+"5,1",,1.4,0.3,setosa
+6.4,2.8,5.0,1.4,versicolor
+5.3,2.6,4.4,1.7,virginica
+5.9,2.3,"4,5",,Iris-versicolor
+5.3,4.1,1.6,0.4,setosa
+4.8,3.3,1.3,0.1,satosa
+"8,0",3.6,6.3,2.6,virginica
+5.1,3.5,1.3,0.1,setos
+?,3.8,1.7,0.4,setosa
+5.3,2.6,3.8,1.3,versicolor
+7.3,3.3,5.6,2.0,virginica
+5.5,3.1,4.2,1.3,versicolor
+4.9,3.7,1.2,0.1,setosa
+4.9,3.1,1.3,0.3,setosa
+6.2,?,4.7,1.2,versicolor
+5.2,3.9,1.6,0.4,SETOSA
+5.7,2.2,4.2,1.3,versicolor 
+5.2,2.3,3.5,1.0,Iris-Versicolor
+7.0,3.1,5.6,2.0,virginica
+5.0,3.3,1.4,0.3,Iris Setosa
+5.2,3.5,"1,6",0.3,Iris-Setosa
+5.4,3.5,nan,0.3,setosa
+6.9,3.2,5.8,2.1,Iris-virginica
+5.6,4.4,1.6,0.3,setosa 
+4.8,2.9,1.5,0.2,setosa
+4.6,3.5,1.1,0.1,SETOSA
+5.8,2.4,4.0,1.2,Iris-Versicolor
+5.4,3.5,nan,0.3,setosa
+4.9,"3,3",1.7,0.2,setosa
+5.7,2.8,4.2,1.4,versicolor
+5.2,3.3,1.7 cm,0.1,setos
+4.8,3.1,1.4,0.2,SETOSA
+4.8,3.3,1.6,0.1,setosa
+5.4,2.7,4.5,1.5,Iris-Versicolor
+6.2,3.1,5.0,,virginica
+5.3,,1.6,0.3,setosa
+6.2,2.5,4.6,1.2,versicolor
+6.2,2.9,4.5,1.4,Versicolor
+7.5,"2,9",6.5,2.1,VIRGINICA
+5.3,3.6,1.4,0.3,setosa
+-,"2,4",4.4,1.2,versicolor
+7.4,3.2,6.1,1.8,virginica
+6.8,3.3,5.8,2.2,virginica
+5.8,2.8,4.3,1.2,versicolor
+5.7,3.3,-1.0,2.2,virginica
+7.2,3.2,5.3,1.6,versicolor
+6.0,3.2,4.7,1.6,Iris Versicolor
+4.5,3.2,1.2,0.4,Iris-setosa
+6.4,3.1,4.0,1.3,Iris-versicolor
+5.2,3.7,1.7,0.3,setosa 
+5.5,4.1,1.4,0.3,setosa 
+5.2,3.4,1.3,2.0,setosa
+6.7,3.5,5.4,2.4,virginica
+4.9,null,1.5,0.2,satosa
+6.5,3.1,5.5,2.3,Virginica
+5.9,2.3,4.3,1.2,versicolor 
+5.2,2.5,4.6,1.8,VIRGINICA
+6.4,3.1,4.8,1.3,Iris-Versicolor
+5.3,3.8,1.7,0.4,Iris-Setosa
+6.8,3.2,5.4,1.8,virginica
+5.6,2.7,4.4,1.3,versicolo
+5.4,3.2,4.1,1.4,Versicolor
+5.8,2.3,4.0,1.0,versicolor
+5.5,2.3,3.8,1.0,varsicolor
+8.0,3.7,6.3,2.0,VIRGINICA
+6.8,3.3,58.0,19.0,virginica
+4.8,32.0,1.4,0.1,satosa
+6.0,-5.2,4.2,1.3,versicolo
+4.7,3.4,1.2,0.3,setosa
+6.5,2.5,4.4,1.2,versicolor
+5.1,3.6,1.6,0.4,Iris Setosa
+6.3,2.6,-5.2,1.4,versicolor
+7.3,?,5.6,0.0,virginic
+5.3,2.7,3.8,1.2,versicolor
+6.3,3.3,5.1,1.8,virginica
+7.1,3.2,5.9,2.2,virginica
+6.5,2.6,4.5,1.3,versicolor
+5.6,2.3,4.2,1.3,Iris Versicolor
+5.9,3.2,4.2,1.5,versicolor
+4.7,3.1,1.4,0.2, setosa 
+5.5,2.5,3.5,1.1,versicolor
+nan,2.9,"5,4",2.0,virginica
+68.0,"2,6",5.2,?,virginica
+6.4,3.2,5.5,1.9,virginica
+65.0,2.7,5.5,2.2, virginica 
+4.5,3.1,1.3,0.1,SETOSA
+5.9,2.7,4.2,1.2,versicolor 
+6.6,3.1,4.8,1.5,varsicolor
+5.2,3.8,,0.1,Setosa
+6.0,2.6,4.1,nan,versicolor
+6.8,nan,6.0,,virginica
+5.4,3.6,1.5,0.3,setosa 
+5.0,3.5,1.7,0.4,Iris-setosa
+999.0,3.1,4.2,0.0,versicolor
+6.0,2.9,5.2,2.1,Iris-virginica
+6.1,2.8,4.4,1.3,versicolor
+6.4,2.5,4.2 cm,1.4,versicolor
+5.6,2.6,4.3,1.3,varsicolor
+5.8,3.0,4.2,1.3,versicolor
+5.8,2.6,3.9,1.2,versicolor
+7.5,3.0,6.9,2.1,virginica
+5.1,3.6,1.7,"0,5",SETOSA
+5.9,3.1,4.0,1.2,versicolo
+5.0,"2,9",99.9,0.1,Iris-Setosa
+7.4,3.6,"6,0",2.3,virginica
+5.9,3.1,4.9,2.1,virginica
+5.0,3.3,1.4,0.1,setosa
+5.5,4.0,"1,5",0.4,setosa
+6.7,2.5,5.6,1.7, virginica 
+4.9,3.3,1.4,0.3,satosa
+5.2,2.5,4.9,2.4,virginica
+4.7,3.2,1.6,3.0,setosa
+7.5,3.0,6.3,2.0,virginica
+6.8,3.2,4.9,1.7, versicolor 
+7.6,3.1,6.5,2.2,virginica
+5.3,3.6,1.7,0.2,satosa
+4.8,2.7,1.5 cm,0.1,setosa
+5.8,3.1,4.2,1.3,versicolor
+5.3,3.6,1.4,0.3,Setosa
+5.0,3.3,1.6,0.2,Iris-Setosa
+5.5,2.6,3.8,1.2,versicolor
+5.4,2.7,3.8,1.3,versicolor
+7.4,3.1,6.4,2.0,virginica
+"7,2",2.6,6.3,2.0, virginica 
+6.8,3.1,5.5,2.1,virginica
+7.2,3.1,6.0,2.2,virginica
+6.3,3.0,3.8,1.2,versicolor 
+6.2,2.6,4.8,1.6,virginic
+5.1,3.1,1.2,0.5,setosa
+6.8,2.9,4.8,1.6,versicolor
+5.6,25.0,3.7,-5.2,versicolor
+4.6,3.3,1.4,"0,1",setosa
+5.8,1.9,3.8,1.0,Iris-Versicolor
+5.9,2.8,4.4,1.6,Iris-versicolor
+5.4,3.1,4.3,1.5,versicolor
+0.0,N/A,1.5,N/A,setosa
+5.3,2.7,4.0,1.1,versicolor 
+7.1,2.9,6.5,1.8,Iris Virginica
+6.6,3.4,5.6,2.5,virginica
+4.9,3.5,1.6,0.3,setos
+5.2,3.7,1.5,0.2,setosa
+5.1,3.8,1.6,?,setosa 
+5.5,2.7,3.8,1.2,versicolo
+5.0,3.5,1.6,?,Iris-setosa
+4.9,3.2,"1,3",0.2,setosa
+4.6,3.2,1.4,0.4,setosa
+7.0,2.7,5.7,2.2,virginica
+5.3,4.2,1.7,0.4,setosa
+5.3,3.5,"99,9",0.1,setosa
+nan,3.0,4.8,1.4,versicolor
+4.9,3.2,1.3,0.4,setosa
+5.5,2.7,4.5,2.2,virginica
+4.8,3.4,1.5,0.3,Setosa
+"7,4",3.2,6.5,2.4,virginica
+4.6,3.2,1.3,0.2,setosa
+6.6,2.9,4.3,1.4, versicolor 
+nan,2.3,5.7,1.7,VIRGINICA
+6.0,3.0,4.4,1.5,varsicolor
+7.6,3.2,null,2.0,Iris Virginica
+"6,3",2.6,4.6,1.4,varsicolor
+5.1,"2,5",3.6,1.0,versicolor
+6.2,,4.2,1.3, versicolor 
+8.1,3.3,6.6,2.6,virginic
+6.1,3.2,4.9,1.7,virginica 
+4.7,2.9,1.3,0.1,setos
+4.4,3.4,1.3,,satosa
+6.0,2.6,4.5,1.5,versicolor 
+7.4,3.2,6.6,1.9,virginica 
+6.8,2.9,4.5,1.1,VERSICOLOR
+6.0,2.8,-5.2,1.3,varsicolor
+4.8,99.9,1.6,0.1,
+7.1,2.9,5.9,"1,6",virginica
+4.9,3.4,1.7,0.3,setos
+5.0,3.1,1.2,0.3,setosa
+5.1,3.3,1.8,0.4, setosa 
+6.7,3.2,5.8,2.2,virginica 
+5.2,4.0,0.0,,setos
+5.0,3.8,1.6,0.5,setosa
+5.7,2.7,4.5,"1,3",VERSICOLOR
+5.4,4.0,1.4,0.2,setosa
+5.0,3.4,1.4,0.3,Iris-Setosa
+6.2,2.6,4.5,1.3,Iris Versicolor
+6.9,3.2,5.4,2.1,Virginica
+6.7,3.2,6.0,2.5,virginica
+5.1,3.4,1.2,0.3,setosa
+5.3,2.5,3.5,0.8,versicolor
+5.6,4.2,1.3,0.2,setos
+5.0,3.2,1.3,0.3,setosa
+6.9,3.4,5.7,2.6,virginica
+6.8,2.7,4.8,1.5,versicolor
+5.6,3.9,1.4,0.2,Iris-Setosa
+7.3,3.1,6.5,1.7,virginica
+7.0,3.1,5.9,2.1,virginica
+6.3,3.0,4.6,1.3,VERSICOLOR
+99.9,null,4.2,1.3,versicolor
+5.9,"2,7",5.1,1.9,virginica
+4.7,3.5,1.6,0.1,setosa
+4.9,3.4,1.5,0.5,setosa
+5.3,99.9,1.5,0.2, setosa 
+5.8,3.1,5.5,1.9,virginica
+6.8,2.9,5.5,2.2,virginica
+7.1,2.8,6.1,2.1,virginica
+5.8,"3,2",4.2,1.4,versicolor
+6.6,3.3,5.8,2.3,virginica
+0.0,2.2,3.8,"1,0",versicolor
+5.5,3.2,3.9,1.3,Versicolor
+N/A,2.6,4.0,1.4,versicolor 
+6.7,3.0,4.3,1.4,Iris-Versicolor
+-,2.7,5.7,2.1,virginica 
+6.2,3.1,5.4,23.0,Iris Virginica
+4.7,2.8,1.5,0.3,setosa
+6.7,2.5,5.7,2.0,VIRGINICA
+6.5,3.0,5.4,2.0,virginica
+6.4,3.2,5.0,999.0,versicolor
+6.2,3.0,4.6,1.5,versicolor
+0.0,2.9,5.0,1.6,versicolor
+5.6,3.0,5.0,1.8,virginica
+6.8,3.0,5.3,2.2,virginica 
+5.1,3.3,1.4,2.0,setosa
+6.9,2.7,5.1,2.4,virginica
+5.5,2.6,3.8,1.2,versicolor
+6.8,3.1,5.6,2.0,virginica
+6.3,"3,1",5.2,1.8,virginica 
+-,3.6,1.2,0.3,Iris Setosa
+5.5,2.5,4.2,1.3,varsicolor
+5.5,,4.7,1.6,Iris-Virginica
+5.5,2.7,4.9,1.7,virginica
+5.7,2.1,4.8,1.5,virginica 
+4.8,2.4,3.1,0.8,versicolor
+7.5,3.8,6.4,2.0,virginica
+5.9,2.6,4.2,1.1,
+7.0,3.7,5.8,2.2,virginica
+"6,5",3.0,5.8,1.7,virginica
+5.3,2.6,3.8,1.2,Iris-Versicolor
+6.8,2.7,5.8,1.9,Iris Virginica
+5.3,null,-,N/A,Iris-Setosa
+6.2,3.0,5.3,1.8,Iris-Virginica
+5.1,3.5,1.5,0.4,setosa 
+6.4,2.9,4.4,0.9,versicolor
+7.0,2.6,5.7,2.0,virginic
+5.7,23.0,4.7,15.0,virginica
+5.0,3.5,999.0,0.1,Iris-setosa
+5.8,2.5,4.1,1.3,versicolor
+7.1,3.1,5.9,2.3,virginica
+6.0,2.9,4.2,1.3,versicolor 
+4.9,3.1,1.2,0.2,setosa
+6.8,3.5,60.0,2.3,Iris-Virginica
+5.5,3.6,null,0.3,setosa
+6.9,3.1,5.0,1.6,versicolor 
+4.8,3.5,1.6,0.3, setosa 
+4.4,?,1.3,0.1,setos
+5.0,3.3,,0.2,SETOSA
+-5.2,3.6,1.5,0.2,Iris-setosa
+4.8,3.7,,0.4,setosa 
+5.2,3.5,1.3,0.2,setosa
+4.6,2.9,1.2,0.1, setosa 
+6.2,3.2,4.3,1.3,versicolor
+6.3,3.6,5.4,1.9,virginica
+7.4,2.9,6.0,2.1,virginica
+5.8,nan,3.6,,versicolor
+6.5,3.0,5.4,"2,4",virginica
+5.8,2.4,4.9,2.1,Iris-Virginica
+6.7,3.0,5.9,2.0,virginica
+6.1,3.1,5.4,1.9,virginica 
+4.7,-,"1,5",0.1,setosa
+5.0,"2,9",99.9,0.1,Iris-Setosa
+4.9,3.0,1.4,0.2,setosa
+6.8,3.5,5.7,1.9,Iris Virginica
+6.3,"3,1",5.2,1.8,virginica 
+6.3,2.8,4.6,1.3,versicolor
+7.8,32.0,nan,1.9,virginic
+5.3,2.2,4.0,1.1,versicolor 
+4.9,3.9,1.1,0.2,Iris-setosa
+4.9,2.9,1.4,0.2,setosa
+6.6,2.7,4.4,1.3,versicolo
+6.4,2.7,5.7,2.2, virginica 
+6.8,2.9,4.9,1.7,versicolor
+5.3,3.2,4.3,2.2,virginica
+5.4,2.5,4.1,1.1,versicolo
+6.3,2.6,5.1,1.9,virginica
+6.6,3.6,5.2,1.5,versicolor
+5.4,2.4,3.4,0.9,varsicolor
+4.6,null,3.5,1.3,versicolor
+-5.2,3.6,1.5,0.2,Iris-setosa
+"6,3",2.8,3.8,1.1,Iris-Versicolor
+6.1,2.6,4.9,2.0,virginic
+5.3,3.6,1.8,0.5, setosa 
+5.9,3.1,4.7,1.7,versicolor
+6.0,2.8,5.4,2.0,Virginica
+6.0,2.5,4.9,1.4,versicolo
+6.2,2.7,?,?,virginica
+5.0,2.7,-,0.3,SETOSA
+"5,2",-,3.4,0.9,Iris-Versicolor
+6.3,3.0,4.1,1.3,versicolor
+4.9,3.6,1.5,0.1,setosa
+5.6,2.7,4.6,1.5,virginica
+6.6,2.9,4.6,1.5,versicolor
+6.1,2.7,4.4,1.5,versicolor
+6.1,2.7,5.3,1.7,virginica
+4.9,3.3,1.5,0.1,Setosa
+8.2,3.3,6.5,2.4,virginica
+6.0,3.0,4.6,1.6,versicolor 
+6.1,2.8,4.6,"1,6",versicolor
+"6,8",3.4,6.2,1.9,virginica
+6.1,2.2,5.2 cm,2.1,virginica
+5.9,3.1,4.5,1.5,versicolor 
+6.5,"3,0",4.3,1.4,versicolo
+5.4,2.5,4.0,1.0,versicolor
+67.0,3.1,5.8,2.3,virginica
+5.7,2.6,5.1,1.7,Iris-virginica
+5.4,3.9,1.7,0.5,setosa 
+7.2,3.2,6.2,2.0,virginica 
+5.1,3.5,1.8,-,setosa
+5.4,3.8,1.7,0.5,setosa
+4.9,3.7,1.3,0.1,Setosa
+5.9,2.9,"3,9",1.1,versicolor
+7.5,2.9,6.5,1.7,virginica
+6.7,2.8,4.9,1.6,versicolor
+4.5,3.1,1.5,0.2,setosa
+5.9,3.2,4.5,1.7, versicolor 
+6.6,2.8,43.0,"1,2",Iris Versicolor
+5.9,2.6,4.6,1.4,versicolor
+7.2,2.8,6.1,null,virginica
+7.1,2.9,5.9 cm,2.0,Virginica
+5.1,3.8,1.5,0.3,Iris Setosa
+7.0,2.8,6.0,2.1, virginica 
+6.0,2.4,4.1,1.3,versicolor
+6.8,3.1,5.6,2.0,virginica
+5.2,3.8,1.3,0.3,NA
+4.8,0.0,1.3,?, setosa 
+61.0,3.2,5.2,1.8,virginica
+7.8,3.3,nan,2.0,virginica
+6.2,28.0,4.6,1.3,Versicolor
+6.1,3.0,4.2,1.3,versicolor
+6.4,2.6,4.4,1.3,versicolor
+5.2,3.3,1.5,0.2,setosa
+5.4,4.0,1.6,0.2,setosa
+6.5,3.4,5.4,2.4,virginica
+5.2,null,1.6,,setosa
+6.3,2.0,5.3,1.7,Iris Virginica
+5.8,2.8,4.2,1.3,versicolor
+5.8,2.4,5.2,1.5,virginica
+7.7,3.1,6.1,1.5,virginica
+7.3,nan,6.0,2.6,Iris-Virginica
+7.9,3.4,6.6,2.3,virginica
+5.3,2.8,3.9,1.3,Versicolor
+5.9,2.7,null,1.1,
+5.7,2.5,"4,9",1.6,virginic
+4.8,null,1.5,0.3,Iris-setosa
+5.1,3.5,12.0,0.3,Setosa
+nan,2.6,null,1.1,versicolor
+4.7,3.1,1.5,0.2,setosa
+5.9,3.0,5.2,2.1, virginica 
+5.2,2.5,3.9,1.4,Versicolor
+4.7,3.8,1.6,0.4,Iris Setosa
+5.6,3.2,4.6,2.0,virginic
+5.3,3.6,1.5,0.3,setosa
+5.5,4.0,1.7,0.2,setosa
+5.8,2.5,4.3,1.4,Iris-Versicolor
+5.9,3.2,4.9,1.7,versicolor
+5.9,2.1,4.6,1.5,virginica
+7.2,2.9,5.8,1.7,virginica
+4.0,2.5,1.3,0.1,setosa
+5.2,3.3,1.5,0.3,Iris Setosa
+5.3,3.9,1.3,0.2,Iris-setosa
+5.7,3.3,"42,0",1.5,versicolor
+4.8,3.6,1.2,0.2,setosa
+4.6,2.8,1.3,0.3,setosa
+5.4,2.2,3.9,1.0,varsicolor
+nan,3.1,5.2,2.0,virginica
+"5,1",3.2,1.2,0.1,setos
+4.9,3.1,1.5,2.0,setosa
+5.8,3.1,4.4,1.5,Versicolor
+5.2,3.7,1.5,0.1,Iris-setosa
+5.7,2.7,4.3,1.4,versicolor
+5.1,?,1.7,0.2,setosa
+?,3.6,1.4,0.2,Iris-Setosa
+5.7,2.1,4.1,1.1,Iris Versicolor
+6.2,2.8,5.4,"1,7",Virginica
+5.2,"3,4",1.3,0.3,SETOSA
+5.2,3.2,"1,3",0.3,Iris Setosa
+6.9,3.0,5.6,1.6,virginica
+7.0,3.1,5.8,2.2,virginica
+6.4,3.1,5.1,2.0,virginica
+4.7,2.6,3.0,1.0,versicolor
+6.9,2.7,6.2,-5.2,virginica
+6.0,2.9,5.0,2.3, virginica 
+7.0,3.0,5.6,1.8,virginica
+6.8,3.3,5.8,1.7,virginica
+4.6,3.3,99.9,0.2, setosa 
+7.6,3.4,N/A,2.1,virginica
+6.1,2.7,5.1,1.8,virginica
+5.3,"3,2",1.3,0.2,SETOSA
+6.8,3.4,5.7,2.1,virginica
+5.1,3.6,1.5,0.4,setosa
+5.7,2.4,4.1,1.2,Iris Versicolor
+6.1,2.8,4.9,1.6,
+6.7,3.4,5.7,2.2,virginica
+6.1,2.4,5.6,1.3,Iris-virginica
+6.9,3.4,5.7,2.6,virginica
+5.9,2.6,5.5,1.9,virginica
+6.3,2.8,4.5,1.3,Versicolor
+5.3,2.7,3.2,1.0,versicolor
+5.5,2.7,3.9,1.4,VERSICOLOR
+6.9,3.1,5.8,"2,3",virginica
+6.7,3.1,6.0,999.0,virginica
+5.7,2.5,4.7,1.7,virginica
+7.2,?,6.3,2.2,Iris-Virginica
+6.0,2.6,5.4,2.3,VIRGINICA
+5.1,3.4,1.2,0.3,setosa
+"51,0",3.7,1.3,3.0,setosa
+6.5,2.9,4.6,1.3,versicolor
+5.3,3.3,1.5,null,satosa
+6.3,2.7,5.2,2.3,virginica 
+6.5,3.9,5.4,2.7,virginica
+4.4,2.9,1.4,0.1,setos
+7.4,2.5,6.5,1.8, virginica 
+5.1,3.8,1.6,0.3, setosa 
+4.3,3.3,1.2,0.1,setosa
+6.1,3.0,4.5,,versicolor
+6.9,3.7,6.0,2.2,Virginica
+6.1,2.8,4.4,1.2,versicolor
+5.2,2.4,3.7,1.2,NA
+5.8,2.9,4.0,1.2,versicolor
+6.4,3.1,5.6,-1.0,virginica
+4.9,2.6,3.5,1.0,varsicolor
+6.7,3.2,5.4,,virginica
+6.1,2.7,4.1,1.2,versicolor
+4.5,3.0,"1,5",0.2,Setosa
+5.3,3.8,1.8,0.3,setosa
+4.8,3.0,1.5,0.2,Iris Setosa
+7.4,3.0,6.4,2.1,virginica
+6.5,2.8,5.6,2.3,virginica
+,2.5,nan,1.1,VERSICOLOR
+?,4.1,1.5,0.2,Setosa
+4.7,2.8,1.6,0.1,setos
+6.1,3.4,4.3,1.5,versicolor
+5.2,3.7,1.2,0.3,setosa
+5.8,2.2,4.2,1.3,versicolor 
+5.0,2.5,4.6,1.8,Virginica
+6.7,2.8,5.0,1.6,Iris Versicolor
+5.9,3.2,4.1,1.3,versicolor
+6.0,3.1,5.1,1.7,Versicolor
+6.4,-1.0,53.0,1.8,virginica
+5.3,3.6,1.4,0.4,setosa
+"5,7",3.9,1.8,null,setosa
+5.6,2.6,4.0,0.9,versicolor
+4.8,3.4,1.4,0.2,setosa 
+5.6,2.6,4.2,1.4,Iris-versicolor
+6.3,2.8,5.1,19.0,Iris Virginica
+6.7,3.3,6.1,2.1,virginica
+4.8,3.2,1.4,0.2,setosa
+5.3,4.0,1.6,0.3,setosa
+6.4,3.1,"4,7",1.7,versicolo
+7.4,3.1,6.2,1.8,virginica
+5.4,3.7,1.4,0.2,setosa
+-,2.7,4.3,1.4,versicolor
+6.2,24.0,3.7,0.9,versicolor
+6.4,2.8,4.7,1.4,versicolor
+6.6,3.0,4.5,1.6,versicolor
+4.3,3.3,1.4,0.1,setosa 
+7.2,?,6.2,2.1,virginica
+6.1,2.7,4.9,1.8,Iris-Virginica
+4.8,3.2,1.7,0.3,satosa
+4.4,1.8,3.1,0.8,Iris-versicolor
+7.2,3.2,6.1,2.1,virginica
+5.0,3.6,1.3,0.1,Iris-setosa
+5.5,2.7,3.9,1.4,VERSICOLOR
+6.6,3.2,5.9,1.9,virginica
+5.0,,1.5,0.2,setosa
+5.5,2.6,4.9,1.8,virginica
+7.7,3.4,5.8,nan,virginica
+4.6,3.3,1.4,0.1,setosa
+6.6,3.1,5.6,2.0,virginica
+6.3,nan,5.1,1.4,Iris Versicolor
+6.0,"3,1",4.2,1.4,versicolor 
+5.3,3.9,1.6,0.2,setosa
+4.8,3.7,1.4,0.3,Iris-Setosa
+6.9,"2,8",5.5,null,virginica
+5.1,3.5,1.4,0.4,Iris Setosa
+7.2,3.3,6.3,N/A,Virginica
+75.0,2.9,6.1,2.1,virginica 
+6.5,3.0,4.5,1.3,
+7.1,3.2,47.0,1.4,versicolor
+6.2,2.5,4.6,1.3,Versicolor
+5.8,2.5,4.4,1.1,versicolor 
+5.1,3.6,1.9,0.3,setosa
+6.2,2.9,5.1,1.5,versicolo
+7.3,3.2,6.5,2.3, virginica 
+5.9,3.4,5.2,2.4,Iris-Virginica
+6.9,3.4,5.5,1.7,Iris-Virginica
+6.0,2.2,5.1,1.2,virginica
+"6,1",3.4,5.1,2.6,virginic
+6.7,3.1,6.0,2.4,Iris-Virginica
+5.4,3.8,1.7,0.3,setosa
+6.0,2.9,4.6,1.3,versicolor
+5.6,2.8,3.6,1.1,versicolor
+5.2,3.7,1.4,0.1,setosa
+6.2,2.8,4.4,1.5,versicolor
+6.6,3.0,6.0,1.7,virginica
+5.1,3.6,1.5,0.3,setosa
+6.5,3.3,5.2,1.9,VIRGINICA
+6.0,3.0,4.0,1.2,VERSICOLOR
+null,3.3,1.7,0.3,satosa
+6.6,2.6,5.7,2.0,virginica
+6.0,2.8,5.5,1.8,virginica
+5.2,3.2,"1,3",0.3,Iris Setosa
+4.9,3.4,1.8,0.3,setosa
+6.4,3.4,4.9,1.5,versicolor
+6.1,2.8,4.4 cm,1.2,versicolor
+6.6,2.9,4.3,1.3,Iris-versicolor
+7.5,3.2,6.3,2.4,virginica
+7.4,3.2,6.4,1.7,virginica
+7.3,3.2,6.0,2.1,Iris Virginica
+5.8,2.7,4.5,1.5,versicolor
+5.1,3.5,1.4,0.2, setosa 
+5.7,3.1,4.2,1.4,versicolor
+5.1,3.5,1.8,0.4,Iris-setosa
+4.8,3.0,1.5,0.3,Iris-Setosa
+4.4,2.5,1.3,0.1,setosa
+6.8,3.3,6.0,2.2,virginica
+6.9,3.0,5.5,2.0,virginica
+4.8,3.3,1.5,0.1,Iris-Setosa
+"5,4",3.9,1.7,0.4,setosa
+5.9,1.7,3.8,1.0,versicolor
+6.5,3.1,4.9,1.5,versicolor
+5.1,3.8,1.4,0.1,setosa
+5.1,3.6,1.6,0.2,setosa
+6.4,3.0,"4,3",1.2,Iris-Versicolor
+5.9,2.8,4.8,1.9,Iris-Virginica
+5.1,3.0,3.8,1.2,versicolor
+6.8,3.3,5.4,2.2,Iris-virginica
+6.1,2.8,5.7,2.2,VIRGINICA
+6.8,2.8,6.0,2.0,virginica
+4.9,3.3,1.3,0.3,setosa
+5.9,3.1,4.8,1.7,virginica
+5.2,3.4,1.5,0.2,setosa
+6.2,3.2,5.2,1.7,virginica
+5.1,2.3,3.5,1.1,versicolor
+4.5,2.6,1.4,0.2,setosa
+-,2.2,3.8,1.1,versicolor
+6.9,2.9,6.0,2.0,virginica
+6.5,3.4,-,1.3,versicolor
+6.7,3.3,4.9,1.8,versicolor
+5.8,2.9,4.0,1.4,versicolor
+5.7,4.3,1.9,0.5,Iris-Setosa
+5.9,2.9,3.7,1.3,versicolor
+5.4,4.0,1.9,0.4,setosa
+,3.5,5.6,2.2,Iris-virginica
+47.0,3.0,1.5,0.3,setosa
+6.1,2.7,5.2,1.9,virginica
+6.4,3.4,5.5,2.1,Iris-virginica
+6.1,3.3,4.9,1.8,versicolor
+6.3,3.5,5.4,2.3,NA
+4.6,3.4,1.3,0.2,setosa
+5.8,2.7,42.0,-5.2,versicolor 
+5.4,3.5,1.7,0.1,satosa
+4.9,3.3,1.8,0.5,setosa
+4.9,3.0,1.3,0.1,Iris-Setosa
+5.5,3.5,1.7,0.3,Iris Setosa
+6.6,3.0,5.0,1.9,virginica
+4.9,3.8,1.4,0.1,setosa
+4.7,3.3,1.6,0.3,Iris-setosa
+6.7,"3,0",5.6,1.9,virginica
+7.6,null,6.8,2.7, virginica 
+4.4,3.0,1.3,0.2,satosa
+6.1,3.3,?,1.4,unknown
+5.4,3.4,1.7,0.2,setosa
+7.2,3.7,5.6,2.4,NA
+6.1,2.7,4.2,1.4,versicolor
+6.6,3.3,4.5,,versicolor
+6.5,3.2,5.3 cm,"2,1",virginica 
+6.6,2.8,6.0,1.8,virginica
+7.2,3.2,5.0,1.4, versicolor 
+6.0,2.6,4.5,1.3,Iris-versicolor
+5.1,3.6,1.7,"0,5",SETOSA
+5.5,2.8,4.0,1.4,versicolor
+5.2,2.4,3.9,1.2,versicolor
+6.8,2.9,-5.2,2.4,virginica
+5.1,2.8,3.4,1.0,versicolor
+5.1,-1.0,1.4,0.3,setosa
+5.3,3.4,1.6,0.4, setosa 
+4.8,33.0,1.1,0.2,setos
+5.5,4.1,,0.4,setosa
+7.8,3.1,6.4,1.6,virginica
+7.5,3.4,6.5,2.3,Iris Virginica
+6.7,3.5,5.4,2.0,Virginica
+7.0,3.3,5.8,2.3,virginica
+5.8,3.3,4.4,1.4,Iris-Versicolor
+7.0,33.0,5.2,1.5,Iris-Versicolor
+,2.5,4.0,1.0,versicolor
+5.0,3.5,1.5,0.3,Setosa
+6.0,2.2,4.4,1.4,varsicolor
+7.5,3.0,6.8,"2,2",virginica
+4.7,4.0,1.3,0.3,satosa
+5.5,2.1,3.5,-,Iris-Versicolor
+5.1,3.5,1.3,0.2,setosa
+5.7,2.8,4.4,1.4,Versicolor
+6.6,2.9,5.2,1.5,versicolor
+6.2,2.5,4.3,1.4,Iris Versicolor
+64.0,2.4,5.3,1.6,Iris-Virginica
+4.8,2.9,1.5 cm,N/A,SETOSA
+5.0,3.8,1.7,0.4,setosa
+5.6,2.8,3.7,1.2,Iris-versicolor
+7.1,3.4,5.8,2.2,virginica
+6.4,2.8,5.1,1.8,VIRGINICA
+6.4,3.3,5.5,1.8,virginica
+6.5,29.0,5.7,1.9,virginica
+6.9,3.1,4.6,1.4, versicolor 
+7.2,3.2,5.3,1.6,versicolor
+5.6,null,3.8,1.1,versicolor
+5.2,3.2,1.0,0.2,setosa
+6.0,?,5.1,1.8,virginica
+5.0,"3,2",1.7,0.2,setosa
+5.6,3.1,4.0,1.4,VERSICOLOR
+6.7,3.1,4.8,1.5,versicolo
+4.8,2.9,1.1,0.2,setosa
+6.9,2.8,5.9,2.2, virginica 
+6.7,3.4,5.3,2.4,VIRGINICA
+6.0,2.8,4.4,1.6,versicolor
+6.6,3.2,999.0,2.0,Iris-virginica
+5.5,2.5,3.4,null,varsicolor
+4.8,3.1,1.6,0.2,setosa
+5.7,2.6,3.7,1.1,versicolor 
+6.2,3.4,5.6,2.2,virginica
+4.8,3.4,1.3,0.1,setosa
+5.5,4.1,1.4,0.3,setosa 
+5.1,"2,5",3.6,1.0,versicolor
+6.3,2.8,5.2,2.1,virginica
+7.0,3.2,"4,8",1.8,Iris-versicolor
+7.1,3.0,6.0,1.7,virginica
+"6,4",2.7,,2.0,virginica
+5.9,2.9,4.5,1.3,versicolor 
+7.1,3.5,5.6,1.8,versicolo
+6.9,3.4,5.7,2.3,Iris-Virginica
+6.2,,4.0,1.2,Iris-Versicolor
+6.4,3.3,4.5,1.3,versicolor
+6.0,2.9,5.6,2.0,virginica
+5.8,2.5,4.3,1.3,Iris Versicolor
+N/A,3.1,6.6,2.0,virginica
+99.9,2.7,4.4,1.2,Iris Versicolor
+6.7,3.0,6.1,2.2,virginica
+6.1,2.1,4.9,1.2,virginica
+6.5,2.8,5.6,2.2,virginica
+5.7,3.9,1.6,0.3,setosa
+6.7,3.2,5.7,2.2, virginica 
+6.2,2.5,4.8,1.4,versicolor
+5.6,2.8,4.5,1.3,versicolo
+4.8,3.4,1.6,0.3,setosa 
+6.6,3.3,5.7,2.1,virginica
+6.5,3.0,5.5,nan,virginica
+4.8,3.6,1.5,0.3,setosa
+6.7,2.7,4.7,1.4,versicolor
+5.0,2.6,3.8,1.3,versicolor
+6.0,2.5,3.8,1.1,Iris-Versicolor
+6.9,2.9,6.1,2.1,VIRGINICA
+4.5,2.6,1.3,0.1,Setosa
+null,2.6,3.7,1.2,Iris Versicolor
+5.7,3.8,1.5,0.2,Setosa
+nan,3.2,5.2,2.7, virginica 
+5.3,2.8,4.1,1.4,versicolor
+6.4,2.9,5.1,1.8,Virginica
+5.2,"3,7",1.6,0.2,satosa
+6.3,2.6,4.1,1.2,versicolor 
+5.6,2.6,4.6,1.3,versicolor
+7.1,3.1,6.0,2.0,virginica
+5.0,3.5,1.3,0.3,Setosa
+6.8,3.7,5.7,2.2,virginica
+7.2,3.0,5.9,2.1,virginica
+7.0,2.7,5.9,1.9,Iris-virginica
+6.2,1.9,4.8,1.2,Iris Virginica
+5.1,3.7,1.7,0.2,setosa
+7.2,2.9,6.0,2.2,virginica
+7.1,3.3,5.5,1.7,VERSICOLOR
+6.9,2.7,5.6,1.3,virginica
+6.0,2.7,4.2,1.4,versicolor
+4.6,2.9,1.3,0.2,setosa
+7.4,3.2,5.7,1.6,VERSICOLOR
+6.3,2.5,null,1.2,versicolor
+5.0,3.7,1.4,0.3,Iris Setosa
+7.3,3.4,5.9,?,virginica
+7.4,?,6.0,2.1,Virginica
+6.9,3.1,4.7,1.6,versicolor
+999.0,3.4,1.4,0.2,setosa
+6.2,3.0,4.7,1.5,versicolor
+5.2,2.2,4.1,1.1,varsicolor
+6.6,2.8,-,2.3,Virginica
+5.7,3.9,1.5,0.2,Setosa
+"5,6",2.8,3.8,N/A,versicolor
+4.5,3.4,1.5,0.3,satosa
+6.3,nan,4.5,1.2,versicolor
+6.1,2.5,4.7,"1,4",Versicolor
+null,3.5,1.5,0.2,setosa
+6.5,3.1,?,1.5,Iris Versicolor
+4.9,3.6,1.4,0.3,setosa 
+5.0,3.4,1.5,0.5,setosa
+6.3,3.0,4.9,, versicolor 
+4.6,3.3,1.7,?,Setosa
+6.7,2.7,5.5,2.1,virginica
+5.3,3.0,5.0,1.6,virginica
+6.4,3.2,5.3,2.1,virginica
+5.7,3.1,4.5,1.3,versicolor 
+5.4,3.8,1.6,"0,2",Iris-setosa
+5.2,4.0,1.0,0.4,setosa
+-,2.5,4.4,1.2,versicolor
+6.3,2.9,3.8,1.1,VERSICOLOR
+47.0,3.3,1.4,0.3,setosa
+-5.2,2.7,3.9,1.1,versicolor
+6.5,3.1,4.6,1.5,versicolor
+6.3,3.1,5.0,1.3,Iris Virginica
+4.8,3.0,99.9,0.2,setosa
+6.0,2.4,4.6,1.5,Versicolor
+6.0,2.9,4.6,1.3, versicolor 
+5.8,nan,4.1,1.3,Iris-Versicolor
+6.1,2.4,5.0,1.8,Iris-virginica
+6.8,3.4,5.7,2.1,Iris-virginica
+5.3,2.8,4.2,1.3,versicolor
+,2.7,3.7,1.0,VERSICOLOR
+7.1,3.2,6.0,1.8,virginica
+6.1,3.4,4.3,1.5,versicolor
+6.6,3.3,5.7,1.9,virginica
+68.0,3.6,6.6,22.0,virginica
+5.6,2.6,5.2,2.1,VIRGINICA
+-1.0,3.4,5.8,23.0,Iris-Virginica
+4.6,3.6,1.4,0.3,setosa
+6.4,2.7,5.6,1.5,virginica
+5.4,2.2,4.1,1.1,VERSICOLOR
+4.9,3.7,1.6,0.2,Setosa
+4.9,3.4,1.2,0.3,SETOSA
+6.4,3.1,5.6,-1.0,virginica
+5.1,3.4,1.4,0.2,Iris Setosa
+6.3,3.0,5.5,1.5,virginica
+5.7,4.0,1.4,0.2,Iris-Setosa
+4.9,3.7,"1,7",0.4, setosa 
+5.2,3.8,1.5,0.3,setosa
+"6,3",2.8,4.5,,versicolor
+6.2,3.3,5.7,2.3,virginica
+7.4,3.0,5.1,1.6,versicolo
+4.3,3.8,1.3,0.2,setosa 
+5.3,3.7,1.2,0.2,setosa
+6.5,3.1,5.6,2.1,virginica
+7.7,3.4,5.2,1.8, versicolor 
+6.2,2.7,4.1,1.4,Versicolor
+6.1,2.9,3.9,1.4,versicolor 
+6.7,2.8,4.4,1.5,versicolor
+5.0,2.9,1.6,0.3,setosa
+5.9,,3.9,1.0,
+6.3,2.6,5.1,1.6,virginica
+67.0,3.1,5.8,2.3,virginica
+6.2,2.6,4.8,1.5,versicolor
+6.0,3.1,4.3,1.2,versicolor
+5.1,3.8,1.5 cm,0.1,satosa
+6.4,2.7,5.5,"2,1",
+6.4,,4.7,1.9,virginica
+4.8,3.3,1.5,0.1,setosa
+6.4,2.7,5.7,1.9,Iris-Virginica
+6.4,2.9,nan,1.6,virginica
+6.6,2.6,5.1,2.2,Iris Virginica
+4.8,3.6,1.5,0.2,setos
+"4,9",3.5,1.4,0.4,Iris Setosa
+5.8,2.9,4.2,1.5,Iris Versicolor
+4.4,3.2,1.5,0.2,Iris Setosa
+999.0,3.6,1.6,0.3,setosa
+null,3.4,1.6,0.3,setosa
+4.8,2.8,1.3,0.2,Iris Setosa
+4.9,3.2,1.5,0.3,Setosa
+6.7,3.0,N/A,1.5,Iris-versicolor
+5.9,2.8,3.8,1.2,versicolor
+6.1,2.5,5.5,1.8,Iris-Virginica
+6.0,2.6,3.9,1.3,versicolor
+7.3,3.2,5.9,2.2,virginica
+7.3,3.1,6.3,2.0, virginica 
+5.3,2.8,4.9,1.7,virginica
+6.4,2.7,4.4,1.4,versicolo
+6.0,N/A,5.1,1.8,
+5.8,2.7,4.8,1.8,virginica 
+5.2,-,1.2,0.1,setosa
+4.5,3.2,1.2,0.3,setosa
+6.9,"2,8",5.5,2.2,virginica
+4.8,2.8,4.5,2.3,virginica
+5.7,2.5,4.3,1.2,versicolor
+6.1,2.1,4.9,1.2,virginica
+5.8,2.6,4.3,1.4,versicolor
+5.4,2.7,4.4,2.1,virginica
+7.6,2.8,6.2,1.6,virginica
+6.8,2.9,5.7,2.0,Virginica
+4.7,3.2,1.6,0.4,Iris-Setosa
+5.2,3.6,1.6,0.4,setosa
+4.6,2.6,1.7,0.3,setosa
+5.1,2.8,4.5,2.3,Iris-Virginica
+5.8,3.9,1.3,0.3,setosa
+5.0,3.4,1.3,0.2,setosa
+4.4,2.9,1.2,0.2,setosa
+4.9,3.7,"1,7",0.4, setosa 
+6.4,3.2,5.4,2.2,VIRGINICA
+5.9,3.3,4.7,1.8,virginica
+5.0,2.6,3.5,1.1,versicolor
+4.8,3.1,1.4,0.1,Iris-setosa
+4.7,2.1,"3,9",1.1,Iris Versicolor
+nan,3.9,1.6,0.2,setosa
+-,2.7,4.6,1.4,versicolor
+6.5,2.7,6.0,2.0,Iris-Virginica
+6.0,2.9,4.3,1.4,Iris Versicolor
+4.9,35.0,1.1,0.1,satosa
+5.9,2.8,4.3,1.5,Iris-Versicolor
+4.8,3.1,1.2,0.2,Iris-Setosa
+"5,4",3.9,1.5,0.3,Iris-setosa
+6.2,3.2,4.5,1.5, versicolor 
+5.5,2.5,4.0,1.2,versicolor
+6.1,2.0,4.1,1.0,versicolo
+5.0,3.5,-,0.2,setosa
+7.1,3.2,6.0,1.8,virginica
+5.2,3.3,1.8,0.3,setosa
+5.3,3.4,1.2,0.2,
+6.8,-1.0,5.6,2.1,virginica
+5.0,3.2,1.3,0.1,setos
+5.1,3.4,1.2,"0,4",setosa 
+4.7,3.0,1.5,0.1,Setosa
+5.3,2.8,4.1,1.3,versicolo
+5.0,3.6,1.3,0.3,setos
+6.3,3.0,4.9,, versicolor 
+4.7,3.1,1.1,0.1,setosa
+5.3,2.7,3.3,1.0,versicolor
+6.8,2.7,5.0,1.5,versicolor
+5.4,3.5,1.6,0.3,satosa
+6.1,2.7,4.4,1.3,versicolor
+4.7,3.5,1.4,0.4,Setosa
+6.0,2.9,4.0,1.2,versicolor
+5.0,38.0,1.4,0.2,setosa
+5.2,3.3,1.6,0.4,setosa
+7.2,3.0,6.1,"2,1",virginica
+5.1,2.4,3.8,1.2,varsicolor
+7.0,3.2,null,2.1,virginica
+4.8,2.8,1.5,0.3,unknown
+5.1,3.3,1.5,0.2,Iris-Setosa
+4.8,3.3,1.7,0.2,setosa
+5.9,2.7,4.3,1.4,versicolor
+6.2,3.0,5.3,1.8,Iris-virginica
+5.7,2.9,4.7,N/A,varsicolor
+5.8,2.8,4.1,1.3,versicolor
+6.3,2.8,5.9,2.1,virginica
+7.0,2.8,5.9,1.6,Iris-Virginica
+6.4,3.6,-5.2,1.5,versicolor
+6.3,3.4,5.4,2.1,Iris-Virginica
+4.4,2.7,1.4,0.2,setosa
+4.8,3.3,1.7,0.3,Iris-setosa
+5.6,2.5,4.5,1.3,Iris Versicolor
+4.6,2.9,1.6,0.1,setosa
+5.3,3.9,1.5,0.5,Iris-setosa
+4.0,3.2,1.4,0.1,
+5.9,2.6,3.6,1.0,versicolor
+7.5,3.4,6.6,2.5,VIRGINICA
+6.0,2.9,?,2.4,Iris-virginica
+47.0,3.1,1.8,0.1,setosa 
+6.4,3.1,5.1,1.6, versicolor 
+6.6,3.0,4.5,1.5,versicolor
+6.6,2.5,5.2,"2,1",virginica
+5.9,2.9,4.3,1.2,versicolor
+6.6,3.0,5.1,1.7,versicolor 
+6.0,2.8,4.0,1.2,versicolor
+6.0,2.7,5.6,1.6,Iris-virginica
+6.1,3.3,4.2,1.4,Iris Versicolor
+null,3.5,1.5,0.2,setosa
+5.0,3.1,1.4,0.3,setosa
+50.0,3.7,1.3,0.2,setosa 
+6.3,2.8,5.9,2.1,virginica
+5.2,3.2,1.6,99.9,setosa
+5.3,3.4,1.7,0.3,setosa
+5.9,2.8,4.3,1.4,versicolor
+5.2,"3,3",1.5,0.3,setosa
+4.1,2.7,1.2,nan,satosa
+5.1,3.6,1.8,0.3,setosa
+5.6,?,4.8,1.4,versicolor
+4.6,3.1,1.5,0.1,setosa
+6.3,3.0,4.5,1.5,Iris-Versicolor
+5.0,3.3,,0.3,setos
+5.4,2.4,4.2,1.3,versicolor
+6.3,2.3,3.9,1.0,versicolor 
+5.1,3.4,1.5,0.2,Iris-setosa
+5.5,4.1,1.7,0.3,setosa
+6.3,2.7,N/A,1.3,Iris-Versicolor
+4.0,2.6,"15,0",0.1,setosa
+5.7,2.3,"3,9",,versicolor
+6.9,2.4,5.4,nan,virginica 
+51.0,3.4,1.2,0.2,Iris Setosa
+4.8,3.3,1.4,0.2,setosa
+4.2,3.3,1.5,0.3,satosa
+4.4,2.9,1.7,0.3,setosa
+6.4,2.7,4.6,1.3,versicolor
+6.2,2.9,4.3,"1,4",versicolo
+6.0,2.7,4.6,1.4,Iris Versicolor
+7.4,3.3,6.2 cm,2.2,Iris-Virginica
+5.7,3.6,1.5,0.3,
+5.3,3.8,1.6,0.2,setosa
+5.4,3.6,1.5,0.2,setosa
+7.1,3.3,6.1,2.6,VIRGINICA
+6.5,2.9,6.3,2.2,virginica
+6.2,3.1,,1.2,versicolor
+6.4,3.2,5.3,2.3,virginica
+5.9,-5.2,4.3,1.5,versicolor
+6.3,-,5.4,1.7,virginica
+"5,0",3.7,1.7,0.0,setosa 
+5.1,3.6,1.4,0.2,setosa
+6.5,3.1,5.5,2.1,virginica
+4.5,2.9,1.4,0.2,setosa
+6.9,3.0,5.5,2.0,virginica
+7.5,3.4,6.0,2.4,Iris-Virginica
+7.2,3.0,6.3 cm,1.9, virginica 
+5.5,3.6,1.6,0.2,setosa
+5.5,3.9,1.7,0.2,Setosa
+4.8,3.1,1.6,0.3,satosa
+5.0,3.1,1.4,0.3,setosa
+5.0,3.7,1.4,0.2,setosa
+"5,8",2.6,4.1,1.1,versicolor
+6.3,2.5,5.5,1.6,virginica
+6.7,3.2,5.0,1.9,virginica 
+99.9,4.1,1.4,,setosa
+5.3,3.6,1.3,0.4,setosa
+5.9,28.0,4.3,1.4, versicolor 
+7.7,3.1,6.3,2.1,virginica
+6.3,2.5,4.3,1.3,versicolor
+4.7,3.6,1.4,0.3,setos
+6.3,3.3,5.3,2.0, virginica 
+-,3.5,5.4,2.2,virginica
+5.2,3.8,1.2,0.3,setosa
+44.0,2.7,1.2,0.1,setosa 
+5.3,3.4,1.6,2.0,setosa
+4.8,3.1,1.4,0.1,Iris-Setosa
+6.1,2.5,,2.0,virginica
+6.0,2.7,5.4,2.2,virginic
+5.1,3.3,1.5,0.3,setosa
+N/A,null,1.4,0.2,Iris Setosa
+5.3,3.9,1.5,0.1,satosa
+5.5,2.6,4.5,1.8,Iris-Virginica
+5.8,2.0,4.0,1.2,versicolor 
+5.3,3.4,1.5,0.4,setosa
+6.3,3.2,5.2,1.9,virginic
+6.5,2.7,4.9,1.5,varsicolor
+4.8,3.2,1.4,0.3,Iris-setosa
+6.5,2.7,4.2,1.4, versicolor 
+6.0,2.9,4.8,2.0,virginica
+-,3.7,1.3,0.3,Setosa
+5.0,3.7,1.9,0.4,satosa
+5.1,4.0,1.5,0.3,setosa
+6.3,2.8,5.0,1.3,Iris Versicolor
+6.9,2.9,5.8,2.2,Iris-virginica
+6.2,2.9,4.6,1.7,virginica
+5.9,2.9,4.3,1.2,versicolor
+6.5,2.8,4.8,1.2,versicolor
+6.5,2.7,5.5,2.1,virginic
+-,3.3,1.4,0.4,setosa
+6.3,2.8,4.6,1.3,versicolor
+4.9,3.4,-,0.2,Iris-Setosa
+5.4,4.2,1.8,0.2,setosa
+"6,4",2.9,5.5,1.9,virginica
+6.2,2.2,4.8,1.7,virginica
+4.8,3.4,1.2,0.2,setosa 
+6.4,2.6,"5,6",1.7,virginica
+6.2,3.0,5.1,1.5,versicolor
+6.2,2.4,4.4,1.2,varsicolor
+6.3,2.9,4.8,,versicolor
+7.0,3.0,5.5,2.4,virginica
+5.1,3.8,1.5,0.4,SETOSA
+6.5,2.7,5.0,2.1, virginica 
+5.9,2.9,4.5,null,varsicolor
+6.2,2.6,5.0,1.7,virginica
+4.7,-,1.5,0.2,setosa
+4.9,3.5,nan,0.1,setosa
+6.9,2.5,6.1,2.0,virginica
+5.0,3.4,1.6,0.3,Iris-setosa
+5.2,3.6,null,0.2,setosa
+6.5,3.2,5.8,2.2,virginica
+5.0,3.4,1.2,0.1,Iris-setosa
+6.0,2.8,4.7,1.8,VIRGINICA
+6.5,2.9,5.6,1.8,Iris-Virginica
+4.9,3.6,1.5,0.2,setosa
+4.6,3.2,1.8,0.2,Setosa
+5.5,-,3.9,1.2,Iris Versicolor
+7.2,3.0,6.4,1.9,virginica
+5.0,2.8,1.7,0.3,setosa
+5.6,3.9,1.5,0.2,Iris-Setosa
+6.1,2.9,5.2,2.0,virginica
+6.4,2.7,4.6,1.3,versicolor
+5.8,3.1,N/A,1.5,versicolo
+7.1,3.0,6.0,2.0,VIRGINICA
+6.8,3.5,5.5,nan,virginica
+55.0,4.1,1.4,0.3,setosa
+5.9,23.0,3.6,1.1,versicolor
+7.9,2.7,6.7,1.8,VIRGINICA
+5.7,2.7,null,1.2,versicolor
+5.2,3.4,1.5,0.2,setos
+5.6,2.6,4.9,1.6,virginica
+5.9,2.8,3.9,1.3,versicolor
+6.3,3.2,5.2,1.9,virginic
+4.6,3.3,1.7,?,Setosa
+6.2,2.9,4.5,1.5,VERSICOLOR
+4.6,2.6,1.5,0.3,setosa
+5.2,3.8,1.4,0.4,Setosa
+5.7,2.8,4.4,1.3,Iris-Versicolor
+5.6,2.7,3.9,1.1,versicolor
+6.8,3.6,5.0,1.7,VERSICOLOR
+5.2,4.1,14.0,0.1,setosa
+6.0,2.7,5.1,1.7,virginica
+53.0,1.7,3.6,0.8,versicolor
+6.3,2.2,5.4,1.6,virginica
+7.9,3.3,6.5,2.3,Iris-Virginica
+6.4,3.1,49.0,1.7,versicolor
+5.9,"999,0",4.6,1.5,versicolo
+7.7,3.2,6.1,2.1,virginica
+7.6,3.1,6.7,2.4,VIRGINICA
+5.3,3.3,1.7,0.1,setos
+6.0,3.5,5.6,2.2,virginica
+4.9,3.6,1.4,0.4,setosa
+5.5,2.7,3.4,1.0,versicolor
+4.8,3.3,1.5,0.2,satosa
+6.1,3.0,4.5,1.4,Iris Versicolor
+5.3,3.6,1.4,0.1,setosa 
+6.3,3.2,5.5,2.4, virginica 
+5.0,N/A,1.4,0.3,setosa
+6.1,3.2,4.7,1.4,versicolo
+6.5,3.1,4.4,1.3,Iris-versicolor
+5.5,4.2,1.2,0.4,SETOSA
+5.5,3.7,1.8,"0,3",satosa
+4.9,3.0,1.4,0.2,Iris-setosa
+6.6,2.5,5.7,1.6,VIRGINICA
+6.0,3.5,5.6,2.2,virginica
+4.9,3.0,1.3,0.1,Iris-Setosa
+4.6,3.5,1.6,0.3,setosa
+?,3.5,1.8,0.3,setosa
+6.9,2.4,5.6,1.2, virginica 
+6.2,2.8,5.5,0.0,virginic
+4.8,3.3,1.4,0.3,setosa
+5.0,3.3,1.5,0.4,setosa
+7.8,3.2,6.6,2.7,Iris-Virginica
+5.3,2.2,3.7,1.1,Versicolor
+6.5,3.3,5.0,2.4,virginica
+5.3,3.7,1.5,0.3,Setosa
+6.0,2.8,4.3,N/A,versicolor
+4.9,2.7,3.2,1.0,versicolor
+5.3,3.4,1.5,0.2,Iris Setosa
+"4,5",2.8,1.4,,setosa
+6.0,2.8,4.2,1.2,versicolor
+5.3,3.9,1.4,0.3,setosa
+4.9,3.1,1.2,0.1,setosa
+7.0,2.7,5.8,2.2,Iris-virginica
+nan,3.6,1.5,0.2,setosa
+4.4,3.1,1.5,0.3,setosa
+-1.0,3.5,1.3,0.4,setosa
+5.0,3.2,1.4,0.2, setosa 
+7.0,3.5,5.9,2.3,virginica 
+5.7,2.7,4.0,1.4,VERSICOLOR
+4.7,3.1,1.4,"0,3",setosa
+5.8,3.4,4.8,2.7,VIRGINICA
+4.8,3.4,null,0.1,setosa
+7.2,3.6,6.0,2.1,virginica
+5.4,3.1,1.8,0.4,setosa
+7.1,3.2,5.5,1.6,virginica 
+4.9,3.3,1.5,0.3,satosa
+6.0,2.8,50.0,1.9, virginica 
+7.0,3.3,"6,0",,virginica
+7.8,32.0,6.3,2.5,virginica 
+5.9,2.9,4.0,1.2,versicolor
+6.5,3.0,4.9,1.5,varsicolor
+4.8,2.1,3.6,0.9,versicolor
+7.4,3.1,6.0,2.0,virginica
+5.7,2.4,4.6,1.8, virginica 
+4.8,3.2,1.4,0.3,setosa
+7.1,3.1,5.8,2.2,virginica
+5.8,-,"5,0",1.6,Iris-virginica
+4.9,3.3,1.4,0.2,setosa
+nan,2.9,1.0,0.2,Iris-Setosa
+4.7,?,1.3,0.1,setosa
+5.0,3.3,1.2,0.2,setosa
+63.0,3.0,4.5,1.4, versicolor 
+6.8,2.9,5.8,1.8,
+7.7,3.3,-5.2,2.2,virginica
+6.0,2.6,4.5,1.3,versicolor
+5.7,2.5,4.7,1.7,virginica
+6.7,2.7,4.8,2.4,virginica
+5.9,3.2,5.6,2.1,virginica
+6.9,3.0,5.8,"2,1",virginica
+4.9,27.0,3.7,1.5, versicolor 
+4.9,3.8,1.8,0.3,Setosa
+5.0,2.8,4.7,"1,8",virginica
+5.7,2.9,4.2,1.3,versicolor
+6.2,3.5,4.6,1.7,versicolor 
+5.0,3.0,1.4,0.1,setosa
+N/A,4.4,1.5,0.4,setosa
+5.4,3.9,1.7,0.1,setosa
+6.2,2.5,4.6,1.2,versicolor
+6.2,2.6,4.5,1.4,versicolor
+4.1,3.0,1.4,0.2,setosa
+4.9,2.7,4.3,2.0,Virginica
+6.7,3.1,5.5,2.0,virginica
+5.5,23.0,3.6,1.1,Versicolor
+?,3.1,1.5,0.4,setosa
+5.5,3.8,1.7,0.4,satosa
+4.9,3.8,1.5,0.3,setosa
+5.3,4.0,-,0.1,setosa
+67.0,2.6,5.6,1.9,Iris Virginica
+5.1,3.2,1.7,0.2,setosa
+6.3,2.9,4.4,1.6,versicolor
+6.1,3.2,5.3,23.0,virginica
+6.2,2.6,"4,0",1.2,Iris-versicolor
+6.8,2.6,5.1,1.8,virginic
+5.0,2.5,4.0,1.5,virginica
+4.9,2.8,4.0,1.3,versicolor
+6.2,2.9,5.4,2.0,Iris-virginica
+6.4,2.7,4.1,1.4,Iris Versicolor
+nan,4.2,1.4,0.3,setosa
+5.2,3.2,4.5,-5.2,virginica
+5.5,3.6,1.6,0.4,satosa
+4.9,3.8,1.4,0.1,setosa
+null,2.8,,0.2,Iris Setosa
+4.9,3.5,1.5,0.1,setosa
+5.9,2.8,5.2,2.0,virginic
+5.0,3.1,?,0.5,Iris-Setosa
+6.1,3.0,5.4,2.4,VIRGINICA
+5.5,2.5,4.0,1.2,versicolo
+5.3,2.6,4.7,1.9,Iris Virginica
+6.1,2.7,5.4,1.5,Iris-virginica
+5.8,21.0,4.2,1.3, versicolor 
+7.0,3.1,6.2,nan,virginica
+6.4,2.8,4.5,1.4,versicolor
+4.7,3.7,1.5,0.3,Setosa
+6.8,3.2,5.6,2.6,virginica
+5.3,3.8,1.7,0.3,setosa
+N/A,3.6,1.5,0.3,setosa
+7.1,33.0,6.2,2.2,virginica
+6.5,2.9,5.9,2.3,virginica 
+4.3,2.9,1.3,0.2,setosa
+6.7,3.0,"6,0",1.3,virginica
+-,3.2,1.2,0.3,setosa
+6.3,3.0,4.5,1.5,versicolor
+6.9,3.1,5.0,1.6,versicolor 
+7.0,2.9,5.9,2.0,virginica
+7.4,3.3,6.9,2.1,virginica
+7.1,3.1,6.5,"2,3",virginica 
+6.0,2.6,4.7,1.4,versicolor
+5.1,null,1.5,0.3,setosa
+"6,6",3.0,5.5,null,virginica
+5.4,3.8,11.0,0.3, setosa 
+5.2,-,1.7,0.2,setosa
+5.4,2.7,4.1,,versicolor
+6.3,null,5.4,2.0,Iris-virginica
+5.3,3.8,1.8,5.0,setosa
+5.4,3.9,-,0.3,setosa
+4.8,3.1,1.7,0.4,setosa
+6.2,2.9,4.3,1.4,versicolor
+5.4,2.3,4.4,1.2,Iris-Versicolor
+5.2,3.6,1.7,0.2,Iris-Setosa
+6.4,3.2,4.7,1.7,versicolor
+5.7,3.8,999.0,0.3,
+5.1,3.4,1.4,0.2,setosa
+7.7,nan,6.1,2.4,virginica
+-,3.1,4.5,1.3,versicolor 
+6.3,2.8,4.8,1.4,versicolor
+5.8,2.6,4.9,1.8,virginic
+5.4,2.7,3.9,0.9,versicolor
+6.2,3.0,4.5,1.5, versicolor 
+?,2.4,4.7,1.6,virginica
+6.8,3.8,5.1,1.7, versicolor 
+5.1,3.5,1.2,0.3,setosa
+6.4,2.8,6.0 cm,1.8,Iris-Virginica
+6.2,N/A,5.0,2.0,virginica
+6.7,3.1,?,1.7,virginica
+6.8,2.7,5.5,2.4,virginica
+6.4,3.1,999.0,2.0,virginica
+6.0,2.5,4.5,1.4,versicolor
+N/A,2.6,4.1,1.4,versicolor
+6.7,30.0,4.8,1.4,versicolor
+7.1,3.0,N/A,2.3,Iris-Virginica
+5.7,3.8,,0.3,setosa
+4.7,3.1,1.4,0.2, setosa 
+6.5,3.4,4.6,1.5,versicolor
+4.9,3.5,1.3,0.1,setosa
+4.9,3.6,1.7,-1.0,setosa
+6.6,2.5,5.2,"2,1",virginica
+5.3,2.7,4.0,1.3,versicolor
+5.3,,1.6,0.3,setosa
+5.7,2.1,4.8,1.5,virginica 
+5.8,2.0,3.7,0.9,versicolor
+6.6,2.9,4.3,1.3,VERSICOLOR
+5.9,2.7,4.3,1.3,versicolor
+7.0,3.2,5.5,2.0,virginic
+6.5,3.4,5.7,2.1,virginica
+5.2,2.6,4.0,1.4,Iris-versicolor
+6.7,2.8,6.5,2.2,
+5.6,2.4,4.5,1.5, versicolor 
+6.2,2.4,5.0,1.8,virginica
+6.5,2.6,5.3,2.2,Virginica
+5.3,2.5,3.7,12.0,versicolor
+5.5,-,3.8,1.4,Iris-versicolor
+6.3,2.6,4.0,1.2,Versicolor
+4.8,3.5,1.3,0.3, setosa 
+5.4,4.0,1.3,0.3,setosa
+6.6,2.6,5.2,1.6,Iris-Virginica
+5.8,2.7,4.4,1.5,versicolor
+6.0,2.9,5.6,2.0,virginica
+6.5,3.2,5.8,2.2,virginica
+5.3,3.7,1.5,0.3,setosa
+,3.2,6.4,"2,2",virginica
+null,30.0,5.3,2.3, virginica 
+5.0,"3,3","15,0",0.3,satosa
+6.1,2.5,4.6,1.5,VERSICOLOR
+6.5,3.1,5.3,2.0,Iris-Virginica
+5.1,3.8,1.5,0.1,Iris-Setosa
+5.4,4.0,-,0.3, setosa 
+4.8,3.4,1.4,0.1,Iris Setosa
+4.7,3.1,1.5,0.4,setosa
+6.7,2.5,5.3,1.5,virginic
+6.9,35.0,6.1,2.1,virginica
+5.8,2.9,4.4,1.5,varsicolor
+5.2,2.7,3.5,1.1,versicolor
+6.5,3.0,5.9,2.3,Iris Virginica
+5.2,null,4.2,1.8,virginica
+6.4,2.8,3.9,1.2,versicolor
+5.2,3.3,1.5,0.1,setosa
+8.3,3.1,6.5,1.7,virginica 
+7.3,N/A,6.2,1.7,virginica
+7.0,2.6,5.7,2.1,virginica 
+5.8,2.5,4.0,1.0,varsicolor
+6.7,3.2,5.3,1.7,virginica
+5.1,2.2,?,1.1,versicolor
+6.5,2.8,5.6,1.6,virginica
+4.8,3.2,"1,5",0.2,setosa 
+5.4,3.5,1.6,0.1,setosa 
+6.1,3.2,4.4,nan,versicolor
+-,3.1,?,0.1,setosa
+5.7,4.4,1.4,0.1,setosa
+5.9,2.9,4.5,1.3,versicolor 
+4.9,3.4,1.4,0.1,setosa 
+7.3,null,6.3,?, virginica 
+5.1,3.3,1.4,0.3,setosa
+5.4,2.3,3.3,0.8,VERSICOLOR
+5.7,2.7,4.5,1.3,versicolo
+7.2,nan,6.2,2.1,virginica
+null,2.6,,1.6,virginica
+-,999.0,3.7,1.3, versicolor 
+6.9,2.6,4.6,1.4,Iris-Versicolor
+5.8,2.8,4.1,1.3,Iris Versicolor
+5.7,2.9,4.3,1.2,versicolo
+6.6,2.9,5.6,"1,8",Iris-Virginica
+7.2,3.5,5.7,2.2,virginica
+5.1,3.4,1.3,0.1,satosa
+4.9,3.3,1.7,0.3,setosa
+?,3.6,1.6,0.3,setos
+5.9,3.2,-5.2,1.8, versicolor 
+0.0,2.7,5.6 cm,2.2,virginica
+5.4,3.9,1.4,0.4,setosa
+6.1,2.9,4.1,1.3,Iris Versicolor
+6.3,3.4,5.7,2.7,virginica
+5.4,2.6,4.0,1.2,versicolor
+5.8,2.8,4.3,1.4,versicolor
+7.1,-,5.8,2.1,Virginica
+5.2,3.5,999.0,0.3,setosa
+6.8,3.3,5.6,2.2,virginica
+6.4,2.9,4.4,1.3,versicolor
+6.9,3.4,N/A,1.5,versicolor
+6.0,2.6,5.2,1.6, virginica 
+6.6,-1.0,6.0,2.1,virginica
+6.3,3.1,4.7,1.2,versicolor
+5.3,3.7,1.3,0.4,setosa
+5.1,3.5,1.5,"0,2", setosa 
+4.9,2.7,4.3,2.0,Virginica
+6.8,3.3,5.0,1.8,virginic
+5.3,3.8,1.6,0.2, setosa 
+6.6,2.8,4.5,1.4,versicolor
+4.7,2.9,1.7,N/A,setosa
+999.0,2.5,5.0,1.8,virginica
+5.8,2.6,5.0,2.2,virginica
+5.5,2.7,4.0,1.3,versicolor
+6.8,N/A,5.2 cm,1.6,versicolor
+6.2,null,5.3,-,virginica
+4.9,3.4,1.6,0.3,setosa
+4.9,0.0,4.2,1.4,versicolo
+5.8,2.9,4.4,1.3,versicolor
+5.3,3.6,1.8,0.4,setosa
+5.7,N/A,3.9,1.3,versicolor
+4.7,2.9,1.3,0.2,setosa
+?,2.6,N/A,1.5,versicolo
+4.9,3.3,1.5,0.2,Iris-Setosa
+5.1,30.0,1.4,0.3, setosa 
+-5.2,3.0,5.7,1.9,VIRGINICA
+7.2,3.3,6.3,2.2,Iris-virginica
+5.4,3.7,1.5,0.3,setosa 
+4.4,2.7,1.6,0.4,setosa
+6.1,2.5,5.3,2.0,virginica
+5.5,2.6,3.3,1.2,versicolor
+5.7,28.0,4.3,1.5,versicolor
+7.4,3.2,6.4,1.9,virginica
+5.5,2.7,4.1,1.3,Iris Versicolor
+6.3,3.1,5.1,1.7,VIRGINICA
+6.5,3.3,5.5,1.9,virginica
+5.2,3.3,1.7,0.2,setos
+6.3,2.8,4.5,1.7,versicolor
+6.0,2.7,4.5,1.4,versicolor
+6.2,3.2,4.4,1.5,versicolor
+6.4,3.1,nan,2.5,Iris-virginica
+5.9,"2,6",4.9,2.0, virginica 
+4.4,2.7,1.4,0.4,setosa
+6.8,3.0,6.1,2.2, virginica 
+6.1,2.7,5.4,2.1,virginica
+nan,2.5,4.6,1.5,virginica
+6.1,2.8,4.7,1.5,Iris-versicolor
+7.4,2.6,6.1,1.9,virginica
+68.0,2.8,5.8,1.8,virginic
+5.4,2.3,4.8,1.8,Iris-virginica
+6.9,3.3,5.2,2.5,virginica
+7.2,3.0,5.8,2.1,virginica
+5.1,3.6,1.3,0.4,setosa
+4.7,3.4,1.8,0.1,Iris Setosa
+6.2,2.9,4.9,1.9,Virginica
+5.0,2.5,4.0,1.5,virginica
+48.0,"3,2",1.3,999.0,setosa
+5.3,3.4,1.9,0.4,setosa
+5.5,3.9,1.6 cm,0.6,setosa
+5.2,?,1.5,0.2,setosa
+0.0,2.5,4.0,1.3,versicolor
+4.9,3.5,1.5,0.3,setosa
+6.6,3.0,5.9,1.9,virginica
+5.5,2.3,3.6,0.9,versicolor
+4.8,3.0,N/A,1.3,VERSICOLOR
+5.7,1.9,3.9,1.0,versicolor
+5.2,3.3,1.4,0.3,setosa
+5.5,2.7,3.9,1.1,versicolor
+4.8,3.5,1.5,0.1,setosa
+6.0,3.3,4.2,1.5,versicolo
+4.7,2.8,1.3,0.1,Setosa
+6.6,3.5,5.6,2.4,virginica
+5.2,3.3,1.1,0.3,setos
+6.5,3.0,4.8,1.6,Versicolor
+N/A,3.0,1.4,0.1,setosa
+6.1,2.4,5.3,2.1,Iris-virginica
+6.9,3.0,5.7,nan,virginica
+4.9,3.7,1.6,0.1,SETOSA
+6.2,,4.0,1.2,Iris-Versicolor
+5.4,3.8,1.5,0.2,setosa
+7.6,3.7,6.4,2.6,virginica
+6.1,2.7,5.3,1.4,virginica
+5.6,3.9,1.3,0.2,setosa
+-1.0,3.9,1.3,0.3,Setosa
+,3.1,1.2,"0,2", setosa 
+6.0,3.0,4.4,1.5,varsicolor
+6.3,2.5,4.4,-,versicolor 
+4.9,3.6,1.4,0.1, setosa 
+4.8,2.2,3.4,1.1,versicolor
+5.7,2.6,5.1,1.6, virginica 
+5.7,2.7,5.2,1.9,virginica
+6.2,null,5.7,N/A,virginica
+4.6,3.1,?,null,Iris-Setosa
+5.1,3.9,1.3,0.3, setosa 
+7.6,3.3,6.7,"2,1",virginica
+5.6,2.8,3.8,11.0,versicolor
+5.6,2.8,4.2,1.5,versicolo
+5.1,3.5,1.4,0.1,Iris Setosa
+6.6,3.0,5.8,2.4,virginica
+5.1,3.2,1.4,0.3,Iris-Setosa
+4.8,2.6,3.6,1.2,versicolor
+6.5,2.9,4.4,1.3,versicolor
+6.8,2.9,5.8,2.4,virginica
+5.2,3.9,1.5,0.1,Iris-setosa
+5.9,2.6,5.0,2.1,VIRGINICA
+5.4,2.7,3.7,12.0,versicolor
+5.4,4.1,1.7,0.2,setosa
+5.6,2.3,-5.2,1.5,virginica
+4.8,2.9,"1,4",0.1,setosa
+6.4,2.5,5.6,1.8,virginica
+6.0,2.7,4.1,1.3,versicolor
+6.3,2.7,5.2,1.7,virginica
+5.5,4.3,1.8,0.4,setosa
+6.8,2.0,"5,8",1.6,virginica 
+6.8,2.9,5.5,1.8,virginica 
+5.5,4.0,1.7,0.2,setosa
+6.6,null,4.8,1.4,versicolor
+7.9,3.4,64.0,2.6,virginica
+6.4,3.0,4.7,1.4,versicolor
+5.0,3.9,1.4,0.3, setosa 
+4.6,2.4,3.3,1.0,versicolor
+5.7,N/A,5.0,1.9,Iris-Virginica
+5.0,3.4,1.6,0.4,setosa
+6.1,3.1,4.3,1.4,versicolor
+4.9,3.7,99.9,0.4,setosa 
+6.2,2.6,4.9,1.8,virginica
+5.9,2.6,4.6,1.3,versicolor
+5.3,3.3,1.2,0.4,setosa
+7.3,3.4,5.9,?,virginica
+6.7,3.4,5.6,2.2,virginica
+5.5,2.6,4.0,1.3,versicolor
+6.7,3.0,5.4,2.1, virginica 
+7.5,-5.2,5.9,,VIRGINICA
+5.6,3.8,1.7,0.2,Setosa
+5.3,3.4,1.5,0.3,setosa
+5.0,3.4,1.3,0.1,setosa
+"5,1",3.6,1.3,"0,2",NA
+?,2.2,5.5,1.4,Iris Virginica
+5.3,N/A,1.7,0.2,setosa
+5.1,3.5,1.2,0.2,Iris-setosa
+7.0,,5.2,1.6,Versicolor
+5.9,2.4,3.8,1.1,versicolor 
+6.4,3.1,5.5,N/A,virginica
+6.0,2.7,4.6 cm,1.5,Iris-Versicolor
+6.2,3.0,4.8,1.6,VERSICOLOR
+5.5,2.7,4.6,2.1,Virginica
+"6,2",3.1,5.5,1.8,virginica
+5.2,3.8,1.4,0.1,setosa
+4.8,null,1.5,0.2,Iris-Setosa
+6.2,3.0,?,2.0,Virginica
+5.8,"2,8",4.3,1.3,versicolo
+6.5,3.3,5.5,2.3,virginica
+6.7,2.8,56.0,1.6,virginica
+6.8,3.0,5.9,2.2,virginica
+6.5,2.9,5.1,1.6,versicolor
+6.8,2.5,4.7,"1,4",VERSICOLOR
+5.0,3.6,1.6,0.3,SETOSA
+6.6,3.1,5.8,1.8,Virginica
+6.1,3.3,"4,3","1,6",versicolor
+6.9,2.8,6.0,2.2,Virginica
+5.3,4.0,1.6,0.4,Iris-setosa
+5.4,2.9,4.9,1.8,virginica
+6.1,2.5,4.3,1.1,versicolor
+5.1,3.9,1.3,0.2,setosa
+5.1,2.3,3.7,1.0,versicolor
+5.1,3.6,1.4,0.2,setosa
+4.9,3.4,,0.3,Iris-setosa
+4.7,3.3,1.2,"0,2",setosa
+6.6,2.9,4.5,1.3,VERSICOLOR
+4.9,3.0,1.4,0.4,Iris-setosa
+5.1,3.2,1.6,0.3,setosa
+5.1,2.8,3.7,1.4,Iris-versicolor
+6.0,3.1,4.2,1.3,versicolor
+6.9,3.1,5.8,1.9,virginica
+7.4,3.1,6.1,2.0,virginic
+6.6,2.8,5.7,1.6,virginica 
+5.8,2.8,4.3,"1,2",versicolor
+6.6,3.2,6.0,2.0,Virginica
+5.6,2.6,4.5,1.3,versicolor
+5.0,3.3,1.6,0.2,Iris-Setosa
+6.6,2.8,5.3,1.6,virginica
+5.7,3.8,1.6,0.4,satosa
+5.0,3.5,1.5,0.2,setosa
+6.2,2.7,5.3,1.7,Iris-virginica
+6.5,-1.0,5.3,2.2,Iris-virginica
+6.2,2.6,4.5,1.3,Iris Versicolor
+4.3,29.0,"1,3",0.2,Iris-Setosa
+null,2.9,N/A,0.5,setosa
+999.0,2.9,5.6,2.3,Iris-virginica
+5.0,3.6,1.7,999.0,setosa
+7.4,3.6,6.3,2.5,virginica
+5.5,4.1,1.5,0.3,Iris-setosa
+6.7,2.3,5.5,1.7,virginica 
+5.0,3.8,1.6,0.1,setosa
+7.3,3.1,6.2,2.6,Iris Virginica
+7.4,2.8,6.3,1.8,virginic
+7.3,3.3,6.4,2.2,virginica
+5.7,2.8,4.0,1.3,Iris-versicolor
+6.5,2.7,"5,5",1.9,virginica
+7.2,2.9,5.7,2.2,virginica
+5.0,3.2,1.2,0.3,setosa
+5.2,2.9,1.5,0.1,Iris-Setosa
+7.4,2.9,6.1,2.0,virginica
+4.4,2.3,1.3,0.1,setosa
+7.4,3.5,6.5,2.7,virginica
+6.7,3.3,5.8,null,virginica
+55.0,2.6,4.0,1.2,VERSICOLOR
+6.3,3.3,5.2,1.9,virginica
+6.2,2.7,4.0,1.1,versicolor
+6.4,"2,8",5.1,,virginica
+4.2,3.1,1.3,0.2,setosa
+5.1,3.2,1.8,0.4,setosa
+5.5,3.9,1.7,0.2,setos
+5.3,4.1,nan,0.3,Iris Setosa
+4.5,-1.0,1.3,0.1,setosa
+6.2,2.9,4.5,1.4,versicolor
+4.8,3.4,1.5,0.1,Setosa
+6.4,2.9,5.4,1.9,Iris-virginica
+4.5,2.7,,0.1,SETOSA
+5.6,3.8,1.3,0.3,setosa
+7.0,3.2,6.1,2.4,virginica
+6.5,2.7,4.6,1.5,Iris-versicolor
+7.5,3.3,6.7,2.1,virginica 
+5.2,3.5,1.3,0.2,Setosa
+4.5,3.2,1.5,0.3,setosa
+7.3,3.1,6.4,1.7,virginic
+5.4,2.1,"3,6",0.9,Iris-Versicolor
+"6,3",3.1,5.3,1.8,virginica
+"6,0",2.6,4.4,1.4,versicolor
+4.9,3.0,1.3 cm,0.1,Iris-setosa
+5.3,3.8,nan,-, setosa 
+6.4,3.0,5.5,1.8,virginica
+4.7,3.3,1.3,0.2,SETOSA
+6.2,"3,0",5.0,1.6,versicolo
+7.5,3.0,6.4,1.8,virginica
+999.0,2.7,5.8,2.1,VIRGINICA
+6.3,3.0,5.1,1.9,virginica 
+6.1,2.8,4.1,1.3,Versicolor
+5.7,3.0,4.2,1.5,versicolor
+5.4,3.7,1.4,0.2,setosa
+7.1,3.1,4.8,1.6,Versicolor
+6.6,3.3,4.9,1.6,Versicolor
+4.6,2.9,1.7,0.4,Iris Setosa
+5.3,3.8,1.7,0.4,setosa
+5.2,3.4,1.3,0.2,setosa
+6.2,nan,4.6,1.4,Iris-Versicolor
+99.9,3.1,5.9,2.4, virginica 
+6.3,3.6,4.7,1.6,Iris-Versicolor
+5.2,3.9,1.3,0.4,setosa
+6.0,2.8,5.0,1.4,versicolo
+5.1,3.5,1.7,2.0,SETOSA
+6.5,3.0,5.7,2.0,virginica
+6.0,999.0,4.4,1.5,versicolor
+51.0,3.2,1.5,0.4,setosa
+5.7,3.5,1.4,0.4,setosa
+6.2,nan,null,1.7,versicolor
+5.9,3.0,4.7,1.6,versicolor
+5.7,"2,9",4.0,1.3,versicolor
+5.4,2.3,3.3,1.0,versicolor
+5.1,3.4,1.7,0.3,setosa
+6.2,2.9,3.8,1.2,Versicolor
+5.2,3.7,1.6,0.2,setosa
+6.6,3.3,5.0,1.7,versicolor
+64.0,2.6,-,2.1, virginica 
+6.3,2.3,4.9,N/A,Iris-Virginica
+4.8,,1.2,0.1,setosa
+6.4,2.9,5.0,1.5,Iris Versicolor
+6.2,,4.3,1.2,varsicolor
+6.5,2.7,5.5,1.6,virginica
+7.4,3.3,5.5,1.4,Iris-Versicolor
+6.6,2.9,5.5,1.9,virginica
+5.1,3.7,1.6,0.3, setosa 
+5.5,2.2,4.4,1.4,versicolor
+5.1,3.7,1.6,0.3,setosa
+5.7,2.6,4.4,1.2,versicolo
+6.5,3.2,5.9,2.2,virginic
+5.6,3.7,1.8,0.4,setosa
+6.7,"3,4",5.6,1.9,virginica
+5.2,3.5,1.7,0.3,Setosa
+6.0,2.8,5.4,"1,8",Virginica
+6.4,3.6,54.0,2.6,virginica
+4.7,3.1,1.3,0.1,setosa
+5.9,2.5,4.2,1.3,Iris Versicolor
+6.0,2.5,5.7,1.6,virginica
+5.5,2.5,4.1,1.6,versicolor
+6.5,2.8,5.5,1.9,virginica
+5.0,3.6,1.3,0.3,setosa
+"5,6",2.0,3.8,1.2,versicolor
+5.2,?,?,0.3,Iris Setosa
+4.8,3.0,1.6,0.1,setosa
+5.0,3.3,1.8,0.2,setosa
+6.5,2.6,5.0,1.6,virginic
+5.9,3.0,4.2,1.3,versicolo
+5.1,2.8,3.7,1.3,versicolor
+6.9,2.3,5.9,1.3, virginica 
+7.3,3.1,6.3,1.7,virginica
+6.6,"3,1",5.4,2.2,virginica
+6.1,2.8,4.4,1.3,versicolor
+6.7,3.0,4.8,1.4,versicolor
+6.7,3.2,5.9,2.0,Iris-virginica
+5.7,3.1,3.3,1.2,versicolor
+7.6,2.9,6.8,2.2,virginica
+5.1,-,1.5,0.1,SETOSA
+4.6,3.1,N/A,0.2,setosa
+5.4,?,1.5,0.3,Iris-setosa
+6.4,23.0,3.8,1.2,versicolor
+5.0,,1.5,0.2,setosa
+6.1,2.9,5.6,2.4, virginica 
+6.2,2.6,5.5,1.8,virginica
+70.0,3.7,6.1,2.0,virginica
+5.9,2.9,4.3,1.3,versicolor
+"4,8",3.4,1.5,0.2,setosa
+6.4,3.2,4.8,1.6, versicolor 
+4.9,3.1,1.6,0.1,Iris-Setosa
+5.3,3.4,1.6,0.2,Iris-setosa
+6.1,3.1,N/A,1.4,Versicolor
+6.1,3.2,5.3,23.0,virginica
+4.9,2.4,null,1.2,versicolor
+6.2,N/A,4.2,N/A,versicolor
+7.3,3.4,5.7,2.1,Iris-Virginica
+5.0,3.2,null,0.3,setosa 
+6.4,2.6,5.6,1.8,Iris Virginica
+6.5,3.1,4.9,1.7,virginica 
+6.3,3.0,4.2,?,Versicolor
+6.7,3.7,5.6,2.1,virginica
+5.5,2.1,4.5,1.3,versicolor
+5.4,3.7,1.5,0.2,Iris Setosa
+6.7,3.0,4.6,1.7,versicolor
+5.6,2.1,3.3,0.8,VERSICOLOR
+6.4,2.8,5.6,1.8,virginic
+6.1,2.8,5.0,1.5,versicolor
+4.8,3.1,1.3,0.4,satosa
+6.7,3.2,4.9,1.4,Versicolor
+6.3,3.2,5.1,1.9,virginica
+5.2,nan,3.8,1.4,versicolo
+4.9,3.7,1.3,0.1,Setosa
+6.2,2.8,4.5,1.1,versicolor
+,3.4,5.3,2.4,virginic
+5.9,3.4,5.3,2.2,virginica
+5.8,3.2,5.3,2.4,virginica
+5.3,3.7,1.4,0.2,setos
+6.9,2.9,5.7,2.1,virginica
+5.7,3.6,1.4,0.4,setosa
+5.3,2.5,3.4,1.1,versicolor
+6.0,3.1,5.1,2.0,VIRGINICA
+5.7,2.2,4.3,-5.2,versicolor
+5.7,2.6,4.7,2.0,virginica
+5.6,2.1,3.3,0.8,VERSICOLOR
+4.3,3.8,1.3,0.2,setosa 
+4.9,3.6,1.5,0.1,setosa
+4.9,3.2,1.6,0.4,setosa
+4.9,3.4,1.6,0.3,Iris-setosa
+5.9,2.9,?,1.6,versicolo
+4.7,3.5,1.2,0.2,setosa
+6.4,2.6,4.8 cm,1.5,Iris-versicolor
+4.5,2.7,"1,5",0.3,satosa
+5.9,2.9,4.3,1.1,VERSICOLOR
+6.9,3.1,4.8,1.5,versicolor
+5.2,3.4,1.7,4.0,setosa
+5.9,2.6,3.7,N/A,Versicolor
+5.6,2.8,3.8,1.2,versicolor
+5.0,3.4,1.5,0.2,setos
+6.8,3.4,5.8,2.3,virginica
+5.8,2.8,3.6,"1,0",versicolor
+6.4,2.7,null,1.7,virginica
+4.9,2.6,4.1,1.1,versicolor
+5.7,3.0,4.9,1.5,versicolor
+7.0,2.5,?,1.9,virginica
+5.4,2.3,3.6,1.2,versicolor
+5.8,2.8,4.0,1.2,Iris Versicolor
+5.6,4.1,1.5,0.3,SETOSA
+5.1,2.9,1.5,0.3,setosa
+5.6,N/A,1.8,0.2,setosa 
+4.9,3.5,1.6,0.2,satosa
+7.0,2.9,4.7,1.4,versicolor
+6.1,2.6,5.5,1.9,virginica
+5.9,2.8,4.5,1.6,versicolor
+5.2,3.5,1.4,0.2,setosa
+7.7,3.0,6.4,2.4,Iris-Virginica
+5.1,3.6,1.5,0.3,setosa
+5.0,2.6,3.4,1.2,versicolor
+6.5,3.0,5.6,2.2,virginica
+6.4,2.5,6.0,2.1,virginica 
+5.4,2.4,3.9,1.3,varsicolor
+5.5,4.1,1.5,0.5,setosa
+6.4,3.3,5.2,2.2,virginica
+4.8,3.5,1.4,0.3,Iris-Setosa
+6.0,3.1,5.5,2.1,virginica
+5.9,2.0,4.0,1.0,versicolor
+6.0,2.3,5.3,1.8,virginica
+5.7,2.9,4.4,1.5,versicolor
+6.4,3.1,4.8,1.6,varsicolor
+7.5,3.0,6.7,2.7,virginica
+6.0,2.7,4.3,1.2,versicolor
+4.5,2.7,1.5,0.2,setosa
+5.8,3.0,5.0,1.9,virginica
+7.2,3.3,6.3,2.0,virginica
+7.0,3.0,6.2,2.3,virginica
+4.2,2.7,1.7,0.2,setos
+4.5,3.0,1.7,0.4,unknown
+6.1,3.0,4.1,1.4,Versicolor
+5.0,2.1,3.0,1.0,Iris-versicolor
+5.4,3.6,1.3,0.1,Setosa
+5.4,4.0,1.6,0.4,Iris Setosa
+6.1,3.0,5.3,1.9,virginica
+7.4,3.1,6.6,2.3,virginica 
+5.0,3.5,1.8,0.3,setosa
+4.8,3.6,1.5,0.2,setos
+6.8,32.0,5.7,1.8,virginica
+6.6,2.4,4.6,1.5,Versicolor
+5.6,2.8,4.7,1.7,Iris-virginica
+5.2,3.4,1.4,0.1,SETOSA
+6.5,2.9,,1.5,VERSICOLOR
+4.8,3.9,1.7,0.3,setosa
+6.2,2.8,5.5,2.0,virginica
+6.1,2.6,3.8,0.9,versicolor
+6.9,3.1,4.9,1.5,versicolor
+7.1,3.7,5.2,1.9,Iris-versicolor
+5.1,3.8,1.2,0.2,setosa
+5.0,3.5,1.8,0.2,setosa
+5.5,?,1.3,0.2,setosa
+6.1,2.7,5.2,1.8,virginica
+5.1,2.8,4.1,1.4,versicolor
+5.7,2.8,4.1,1.3,Iris Versicolor
+5.6,2.4,4.0,1.1,Iris Versicolor
+6.6,3.3,5.3,2.1,Iris Virginica
+5.0,3.5,1.4,0.3,setosa
+5.0,3.8,1.7,0.3,SETOSA
+5.3,3.4,1.3,0.3,setosa
+6.4,2.6,5.2,1.8,virginica
+5.2,3.4,1.1,0.2,setosa
+4.6,3.1,1.3,0.1,setos
+6.2,2.9,3.9,1.3,Versicolor
+6.3,2.8,4.5,1.4, versicolor 
+7.0,3.3,6.0,2.5, virginica 
+6.0,2.9,4.6,1.6,versicolor
+5.2,3.5,1.4,0.2,setosa
+5.2,2.3,3.8,11.0,versicolor
+6.1,2.9,?,13.0,versicolo
+4.9,2.0,3.2,1.1, versicolor 
+-,2.4,3.3,0.9,versicolor
+4.5,2.7,1.3,0.1,setosa 
+5.0,3.6,1.4,0.3,setosa
+4.6,3.6,1.6,0.3,setosa
+5.7,2.6,4.1,1.3,versicolor
+6.3,2.6,5.7,1.9,virginica
+6.2,-,4.0,1.3,varsicolor
+7.5,2.7,6.3,2.0,virginica
+4.6,null,1.6,0.3,setosa
+6.7,?,5.9,2.3,virginica
+5.9,2.5,4.3,1.3,Versicolor
+5.5,2.8,3.4,1.2,versicolor
+5.2,3.7,1.3,0.3,setosa
+6.6,3.1,5.8,1.8,Virginica
+-,3.3,5.6,2.4,virginica
+6.8,2.5,5.2,1.9,virginica
+6.2,2.9,4.1,1.2,versicolor 
+6.9,3.1,6.1,2.4,VIRGINICA
+6.0,-,5.2,2.2,virginic
+6.3,3.1,5.2,2.4, virginica 
+5.9,2.5,3.8,1.1,Iris-Versicolor
+5.4,2.5,3.6,1.2,Iris-versicolor
+4.8,3.7,1.8,0.2,SETOSA
+6.6,2.5,5.5,1.9,Iris-Virginica
+5.1,3.4,null,0.1,
+6.0,3.3,4.3,1.5,NA
+4.9,2.6,3.5,1.4,versicolor
+5.1,3.1,1.8,0.3,setos
+5.0,null,3.7,1.0,Versicolor
+6.5,2.9,5.7,2.3,virginica
+6.0,3.0,4.7,1.6,versicolor 
+4.8,3.0,1.5,0.4,setosa 
+4.5,2.7,,0.1,SETOSA
+5.1,3.4,1.4,0.4,satosa
+5.0,3.8,"1,5",0.3,setosa
+,2.6,4.5,1.3,versicolo
+5.2,2.9,4.0,"1,5",Iris-Versicolor
+5.5,"2,5",4.1,1.1,versicolor
+4.5,3.4,1.4,0.3,setosa
+5.3,3.7,1.5,0.3,setosa
+4.7,3.4,1.6,0.3,setosa
+5.5,2.7,3.4,1.0,versicolor
+6.0,2.8,5.2,2.0,Iris-Virginica
+5.2,2.6,4.4,1.5,versicolo
+7.0,?,5.8,2.1,virginica
+5.7,2.6,4.2,1.1,Iris-versicolor
+"5,8",2.4,3.7,?,versicolor
+6.0,99.9,4.8,1.5,versicolor
+4.8,2.5,4.0,2.0,virginica
+5.8,2.5,?,2.3,virginica
+5.4,3.1,1.4,0.3,Iris-setosa
+5.8,2.6,5.2,2.1,virginic
+5.3,2.7,3.9,1.3,versicolor
+6.4,2.7,4.9,1.6,virginica
+6.0,2.5,4.2,1.2,versicolor
+5.1,2.5,4.0,1.3,Iris Versicolor
+5.1,3.6,1.4,0.3,setosa
+0.0,3.4,1.3,0.2,setosa
+7.8,3.3,6.1,2.4,virginica
+6.9,3.2,5.4,2.1,Virginica
+6.9,3.3,5.1,1.6,versicolor
+5.1,3.4,1.6,0.4,setosa
+6.8,3.1,5.9,2.5,virginica
+5.1,3.7,1.6,0.3, setosa 
+4.5,2.9,1.7,0.2, setosa 
+5.7,2.7,4.6,2.3,virginica
+"6,6",2.7,5.6,1.7,Iris-Virginica
+6.5,2.7,5.2,2.1,virginica
+6.2,2.7,5.4,2.0,virginica
+5.4,2.9,3.1,0.9,varsicolor
+6.8,3.0,5.6,2.1,virginica
+5.8,2.6,4.1,"1,3",versicolor
+N/A,2.7,4.4,1.2,versicolo
+5.6,3.1,4.0,,versicolor
+6.3,2.4,4.5,1.4,Iris Versicolor
+7.0,3.2,6.6,2.3,Iris Virginica
+5.1,?,1.3,0.4,setos
+6.0,3.4,4.3,1.4,versicolor
+6.1,3.1,4.4,1.2,versicolor
+6.3,2.7,5.5,1.9,Iris-virginica
+5.3,3.5,1.5,0.3,setosa
+6.8,3.1,6.4,2.4,virginic
+7.1,3.6,5.8,2.0,virginica
+nan,2.9,1.2,null,setos
+6.2,3.1,5.0,,virginica
+6.2,2.7,4.4,1.3,versicolor
+6.2,2.7,4.3,1.5,versicolor
+6.1,3.0,4.0,1.4,versicolo
+5.1,3.5,N/A,0.3, setosa 
+"5,1",3.5,1.4,0.3,setosa
+5.0,3.1,15.0,0.3,setosa
+6.8,3.0,5.5,2.4,virginica
+7.2,3.7,6.2,2.2,virginic
+7.5,2.8,5.7,1.6,VIRGINICA
+6.5,2.9,5.3,2.0,Iris-Virginica
+6.8,3.2,5.8,1.9,Iris Virginica
+6.5,2.5,4.2,-5.2,versicolor
+4.5,3.0,"1,5",0.2,Setosa
+6.8,3.3,5.1,N/A,VERSICOLOR
+6.7,2.7,5.8,1.9,virginica
+5.0,3.8,1.6,0.5,setosa
+6.9,2.7,5.7,1.4,virginic
+7.3,2.9,5.9,2.1,Virginica
+5.9,3.4,4.8,1.5,unknown
+6.7,null,6.1,2.2,virginica
+4.7,3.1,1.2,0.2,setosa
+5.7,3.0,5.3,2.0,VIRGINICA
+5.0,2.5,3.8,1.1,versicolor
+7.0,3.0,5.3,1.7,Iris-virginica
+4.9,-1.0,1.5,-,setosa
+5.5,2.1,3.8,1.1,versicolor 
+6.3,2.7,5.2,1.7,virginica
+6.9,3.1,58.0,2.1,virginica
+6.2,2.7,4.5,1.5,versicolor
+5.3,3.5,1.4,0.3,setosa
+5.7,3.8,1.7,0.3,Setosa
+6.3,2.7,4.0,1.1,versicolor
+5.1,3.2,1.8,null,setos
+6.2,3.1,4.9,1.3,versicolor
+5.9,2.8,4.1,1.3,versicolor
+4.6,2.9,1.3,0.1,setos
+6.4,3.3,4.5,1.5,versicolor
+6.6,2.9,5.5,2.0,virginica
+6.0,3.3,4.2,1.5,versicolo
+6.1,3.0,4.1,1.3,Iris Versicolor
+6.4,2.8,53.0,1.8,virginica
+6.4,2.5,4.4,1.2,versicolor
+5.7,2.6,3.7,1.1,varsicolor
+6.6,2.4,5.6,1.9,virginica
+5.3,2.8,3.8,1.2,Versicolor
+6.3,3.2,5.3,2.4,virginica
+5.5,2.6,4.0,1.1,versicolo
+6.7,3.3,4.9,1.5,versicolor
+4.0,26.0,1.3,0.1, setosa 
+5.7,2.7,4.0,1.4, versicolor 
+5.1,2.4,3.5,1.2,versicolor
+5.5,3.1,4.5,1.5,versicolor
+5.2,2.3,3.1,0.8,Versicolor
+6.7,2.9,5.4,1.8,virginica
+5.9,4.0,1.5,0.4,Setosa
+5.1,3.4,1.5,0.2,Iris-Setosa
+nan,2.7,3.1,1.0,versicolo
+7.2,2.8,5.7,1.7,virginica
+6.1,"2,5",5.6,2.0,virginica
+5.7,"2,7",4.4,1.2,versicolor
+7.3,3.2,6.0,2.1,Iris Virginica
+6.8,-,5.4,nan,Iris-virginica
+5.8,2.5,5.2,1.8,virginica 
+nan,3.2,4.9,1.6,Iris-Versicolor
+5.6,"4,1",1.6,0.3,SETOSA
+6.1,2.6,4.1,1.4, versicolor 
+6.9,2.9,5.8,20.0,Iris Virginica
+5.4,4.1,1.7,0.2,setosa
+6.1,2.8,4.1,1.3,versicolor
+5.3,2.6,3.5,0.8,versicolor
+5.0,3.4,1.4,0.3,setosa
+6.5,3.1,4.5,1.5,VERSICOLOR
+5.4,3.3,3.9,1.3,Iris Versicolor
+6.4,2.9,4.5,1.3,Iris Versicolor
+4.7,3.5,1.3,0.1,setosa
+7.4,3.5,6.0,2.1,virginica
+5.7,2.4,4.1,1.4,Iris Versicolor
+4.7,3.1,1.5,0.4,setosa
+null,4.1,6.1,2.7,virginica
+6.7,2.4,5.5,1.5,virginica
+5.1,N/A,1.7,0.3,satosa
+6.6,999.0,6.0,2.0,Iris-virginica
+4.8,3.3,1.5,0.2,setosa 
+4.9,3.3,1.2,0.1,Iris-setosa
+4.8,"3,1",1.4,0.3,setosa
+7.2,3.2,6.4,1.8,virginica
+5.2,3.3,1.6,0.3,Setosa
+4.8,3.2,1.7,0.2,setosa
+5.5,2.7,3.7,1.1,versicolor
+5.7,2.8,4.4,1.5,VERSICOLOR
+5.1,3.5,1.5,0.3,setosa
+5.9,2.9,4.0,1.3,versicolor
+"5,2",3.7,1.6,0.3,setosa 
+6.3,2.9,5.2,1.9,virginica
+7.2,3.3,6.0,2.3,virginica
+"5,4",2.9,3.8,1.2,VERSICOLOR
+64.0,3.4,5.3,1.9,virginica
+5.6,2.3,4.2,"1,4",versicolor 
+7.9,3.5,6.4,20.0,Iris-Virginica
+6.8,2.6,5.7,1.5,virginica 
+5.6,2.8,4.5,1.4, versicolor 
+4.7,3.1,1.1,1.0,setosa
+5.6,4.4,1.5,0.2,Setosa
+-5.2,2.5,3.7,1.1,Versicolor
+999.0,,nan,999.0,setosa
+4.8,3.1,1.6,0.2,setosa 
+5.0,"3,7",1.4,0.2,setosa
+42.0,2.4,1.3,0.2,setos
+5.4,2.9,4.4,1.8,Iris Virginica
+6.3,2.9,5.7,2.0,virginica 
+5.9,3.2,4.8,2.7,virginica
+null,3.2,1.3,0.4,SETOSA
+5.6,2.6,4.1 cm,1.2,Iris-versicolor
+6.1,2.4,4.2,1.3,versicolor
+7.1,3.5,5.3,1.8, virginica 
+6.1,2.5,4.9,1.8,virginica
+6.6,3.0,5.8,2.5,virginica
+56.0,2.9,4.7,15.0,versicolor
+5.1,3.8,1.5,0.2,setosa
+5.0,3.2,1.4,0.3,setosa
+5.5,2.5,3.9,1.4,Versicolor
+6.0,3.3,4.0,1.5,VERSICOLOR
+6.0,2.7,4.3,1.2,versicolor
+5.0,3.3,1.7,0.2,setosa
+5.4,-5.2,1.4,0.3,setosa
+5.9,2.3,4.4,1.0,versicolor
+5.6,"4,1",1.6,0.3,SETOSA
+6.5,2.8,46.0,1.4,VERSICOLOR
+4.6,2.7,1.5,"0,2",setosa
+6.2,2.7,4.6,1.4,versicolor
+6.6,2.8,5.4,17.0,virginica
+6.9,2.7,5.9,2.0,Virginica
+"4,7",3.3,,0.2,setosa
+5.0,3.4,1.9,0.4,setosa
+4.7,2.9,1.3,0.3,Setosa
+6.3,2.3,3.9,1.0,versicolor 
+4.7,3.7,1.2,4.0,Iris-Setosa
+6.5,2.9,5.1,1.6,virginica
+6.0,2.3,4.6 cm,1.8,Iris-virginica
+6.4,2.7,4.4,1.5,versicolor
+,3.4,1.9,0.1,setosa
+5.2,3.8,1.3,null,setosa
+4.7,3.1,1.5,0.1,setosa
+5.2,3.5,1.4,0.2,setosa
+6.1,2.6,4.4,1.4,versicolor
+7.4,3.6,6.5,2.3,virginica
+5.3,2.7,4.2,1.3,versicolor
+6.1,2.8,5.0,1.5,versicolor
+7.1,3.1,61.0,20.0,Iris Virginica
+5.2,3.8,1.2,0.3,setosa
+6.5,3.0,4.7,1.4,versicolor
+5.7,3.0,"4,3 cm",1.4,VERSICOLOR
+53.0,3.2,1.8,0.3,satosa
+6.3,3.0,?,1.9,virginica
+5.2,2.7,4.3,1.7,VIRGINICA
+6.1,2.3,3.8,1.3,versicolor
+5.4,3.0,4.4,1.4,versicolor
+4.6,3.2,1.6,0.2,satosa
+6.6,?,5.0,1.5,NA
+5.8,2.8,3.8,1.2,versicolor
+5.8,3.8,1.9,0.5,setos
+6.6,-1.0,6.0,2.1,virginica
+5.0,3.7,1.6,0.1,setosa
+5.9,3.1,4.5,2.2,virginica
+5.1,3.5,1.5,-1.0,Iris Setosa
+7.5,36.0,6.1,2.1,VIRGINICA
+5.8,2.6,3.9,-,varsicolor
+61.0,3.0,4.2,1.3,versicolo
+4.8,3.5,1.5,0.1,setosa
+5.5,2.7,5.0,2.4,virginica
+5.1,3.2,1.6,0.3,setosa
+5.9,2.8,"4,2",1.1,versicolor
+5.8,3.3,4.6,1.5,VERSICOLOR
+7.2,3.1,6.0,1.9,virginica
+6.4,2.7,5.6,1.8,virginica
+6.2,2.8,4.6,1.5,Iris-versicolor
+6.3,3.0,4.8,1.5,versicolor
+7.3,3.3,5.8,2.1,virginica
+5.4,2.7,3.7,1.1,versicolor
+4.7,2.9,1.4,0.4,setosa
+5.7,3.0,4.5,1.6,Iris-versicolor
+7.1,3.5,5.2,18.0, versicolor 
+null,3.4,6.1,2.1,virginica
+6.0,2.8,-,1.4,versicolor
+6.7,2.9,6.0,1.9,Iris Virginica
+7.5,"3,2",6.1,1.9,virginica
+nan,3.7,5.5,2.1,virginica
+5.1,3.4,1.4,0.3,SETOSA
+6.6,3.1,6.0,2.4,virginic
+7.2,3.5,5.8,2.2,virginica
+-,2.6,3.5,1.2,Iris-versicolor
+4.7,3.4,1.6,0.2,setosa
+5.0,3.5,-5.2,0.2,setos
+7.0,3.5,6.1,2.1,virginic
+6.4,3.3,,2.2,VIRGINICA
+6.0,2.9,5.3,1.8,Iris-Virginica
+6.1,2.5,4.5,nan,VERSICOLOR
+5.6,2.6,4.2,1.8,virginica
+4.9,2.9,3.2,0.9,Iris-Versicolor
+5.5,2.8,3.8,null, versicolor 
+"6,2",2.8,4.9,1.6,versicolo
+5.2,3.3,1.4,0.3,setosa
+4.8,3.9,1.7,0.3,setosa
+6.2,null,5.2,2.5,virginica
+4.9,2.6,4.2,1.3,versicolor
+5.1,3.2,1.6,0.3,Iris Setosa
+7.0,3.0,6.2,2.3,virginica
+7.3,3.3,?,2.2,virginica
+6.3,2.9,null,2.1,VIRGINICA
+7.2,3.0,5.8,1.8,virginica
+5.4,2.4,3.8,1.3,Versicolor
+null,3.2,4.9,2.0,virginica
+4.6,3.0,1.5,0.3,setosa
+6.7,2.8,5.8,1.8,virginica
+6.7,2.8,4.7,1.6,versicolor
+5.3,2.6,3.8,1.2,versicolor
+6.5,0.0,5.6,2.4,virginica
+?,2.9,5.3,2.2,virginica
+6.3,2.5,4.5,1.3,Iris Versicolor
+4.9,3.8,1.6,0.2,setosa
+6.6,3.0,5.1,2.3,virginica
+6.8,3.1,4.9,-, versicolor 
+6.4,2.7,5.0,2.1,virginica
+6.6,3.2,5.4,2.5,virginica 
+5.2,2.4,4.1,1.2,versicolor
+5.8,3.2,4.7,2.2,virginica
+"5,5",2.6,"4,0",1.3,versicolor
+,4.1,1.6,3.0,setosa
+5.3,3.5,1.6,0.1,setosa
+6.1,3.2,nan,2.4,virginica
+6.4,2.9,4.3,1.3,VERSICOLOR
+5.1,3.8,1.7,0.3,setosa
+5.0,3.4,1.9,0.2,setosa 
+4.8,2.8,1.5,0.2,setosa 
+8.4,3.3,6.6,2.4, virginica 
+7.3,37.0,6.8,2.3,virginica
+7.7,3.5,5.9,2.2,virginica
+6.3,2.6,4.8,1.3,Versicolor
+5.2,2.4,3.3,1.1, versicolor 
+5.5,2.2,3.4,0.9,Iris-versicolor
+5.4,3.9,1.4,0.3,Iris Setosa
+5.1,nan,1.3,0.3,Iris-Setosa
+4.8,2.1,nan,10.0, versicolor 
+5.8,2.5,,1.2,versicolor
+5.1,4.2,1.3,0.2,setosa
+5.1,3.4,1.4,0.2,setosa
+6.1,2.7,4.9,1.8,virginica 
+-,3.2,5.4,1.9,virginica 
+6.6,N/A,5.4,-,Iris Virginica
+47.0,3.0,1.5,0.3,setosa
+6.2,2.6,5.1,N/A,Iris-virginica
+6.7,3.1,5.8,1.8,virginica
+7.3,2.8,,2.0,virginica
+5.9,3.0,4.5,1.5,versicolor
+5.1,3.4,1.6,nan,setosa
+7.1,2.8,5.8,1.7,virginica
+6.7,3.5,5.3,2.1,Iris-Virginica
+5.3,999.0,3.9,1.4,Iris-Versicolor
+6.5,3.0,5.6,2.6,virginica
+4.1,2.2,1.3,0.2,satosa
+6.7,"2,8",5.6,1.9,virginica
+6.0,2.2,5.1,1.2,virginica
+5.6,3.7,1.6,0.2,setosa
+4.8,2.2,3.4,1.0,versicolor
+6.1,3.1,?,2.4,virginica
+6.0,2.8,5.3,1.3,virginica
+5.9,3.2,4.4,1.5,versicolor
+8.2,-1.0,7.2,2.5,virginica
+5.7,2.7,4.5,"1,3",VERSICOLOR
+4.5,2.9,1.4,0.1, setosa 
+5.6,2.5,4.9,1.9,virginica
+4.8,3.3,1.6,0.3,setosa
+4.9,3.7,1.4,0.3,setos
+6.1,2.2,4.8,1.8,Iris-virginica
+6.9,3.2,5.8,2.1,Iris-virginica
+7.1,2.8,5.5,1.9,virginica
+?,2.9,"3,9",1.2,Iris Versicolor
+4.9,3.3,1.6,0.5,setosa
+6.5,2.5,4.4,1.2,versicolor 
+5.8,2.4,4.2,1.1,versicolor
+5.8,4.2,1.6,0.4,satosa
+7.9,3.4,-1.0,2.1,Iris-virginica
+5.5,3.8,1.5,0.3,setosa
+4.9,3.2,1.4,0.4,Iris-Setosa
+4.6,3.1,1.6,0.2,SETOSA
+5.5,2.4,3.8,1.2,versicolo
+5.9,2.7,3.8,1.1,Versicolor
+7.1,3.0,6.1,2.1,virginica
+6.0,3.2,5.0,2.0,virginica
+5.4,2.2,"3,6",N/A,versicolor
+7.2,2.9,6.2,1.9,virginica
+6.4,2.7,4.7,1.4,versicolor
+5.1,3.9,1.7,-,setosa
+62.0,3.2,4.3,1.5,versicolor
+7.2,3.8,6.3,2.4,Iris Virginica
+59.0,3.0,3.8,1.2,versicolor
+5.2,2.2,3.5,0.9, versicolor 
+5.4,2.9,4.9,1.8,virginica
+6.9,3.1,5.9,2.5,virginica
+5.0,3.3,1.5,"0,3",Iris Setosa
+6.4,2.9,4.8,1.5,Iris-versicolor
+7.5,2.8,5.9,1.6,virginica
+4.3,2.9,1.4,0.3,setosa
+4.6,3.1,1.4,0.2,setosa
+7.1,2.9,5.1,1.3,Iris-Versicolor
+5.4,4.1,1.3,4.0,Iris-Setosa
+7.3,2.9,5.5,2.3,virginica
+4.9,3.2,1.4,0.1,setosa
+5.7,2.7,4.3,1.2,versicolo
+5.1,3.6,1.6,0.2,setos
+6.7,3.4,5.6,2.2,VIRGINICA
+5.6,3.0,5.0,1.9,Iris Virginica
+3.9,2.6,1.1,0.1,setosa
+4.8,2.9,1.4,0.3,setosa
+5.1,3.6,1.3,0.2,SETOSA
+5.7,4.1,1.5,0.3,Iris Setosa
+5.6,2.6,3.7,1.2,Versicolor
+5.0,2.5,3.4,0.9,Iris-Versicolor
+6.7,2.9,4.3,1.3,versicolor
+6.0,null,4.4,1.2,versicolor
+5.7,3.5,1.6,0.3,setosa
+5.8,2.5,4.3,1.3,Iris Versicolor
+5.1,1.8,3.5,0.8,versicolor
+5.1,3.5,1.5,0.3,SETOSA
+7.8,3.0,5.9,2.1,virginica
+,3.6,1.5,0.3,Iris Setosa
+6.1,2.8,5.3,2.3,Iris-virginica
+5.4,2.6,4.1,null,versicolor
+"47,0",3.4,1.4,0.4,setosa
+"4,5",3.1,1.6,0.3,setosa
+5.5,3.1,4.4,2.4,Virginica
+"7,4",3.3,6.1,1.7,Iris Virginica
+7.4,3.3,5.9,2.5,virginica
+6.1,2.9,4.2,1.2,versicolor
+6.1,2.5,,1.8,virginica 
+7.0,3.3,,2.2,virginica
+4.9,3.4,1.3,0.1,Iris Setosa
+4.4,3.0,1.7,0.1,setos
+5.0,3.5,1.5,0.5,Iris-setosa
+6.3,2.5,5.5,2.1,Iris Virginica
+6.4,2.7,4.0,1.0,versicolor
+5.4,3.3,1.2,0.2,setosa
+4.8,3.6,1.4,0.3,setosa
+6.2,2.9,5.2,1.9,virginica
+6.3,2.8,4.7,1.2,versicolor
+5.9,2.7,5.1,1.9,virginica 
+6.7,3.1,5.3,1.9,virginica
+5.3,2.7,4.4,1.4,versicolor
+5.7,null,3.9,1.3,versicolor
+5.9,2.6,4.5,1.5,versicolor
+6.5,-,4.9,1.7,VIRGINICA
+5.4,4.4,1.7,0.1,setosa 
+4.6,3.0,1.3,0.1,Setosa
+5.3,2.5,3.9,1.3,Versicolor
+5.2,3.4,1.5,0.3,setosa
+7.7,3.0,6.4,2.4,Iris-Virginica
+5.5,null,4.6,1.7,versicolor
+5.4,2.8,4.1,1.3,Iris Versicolor
+5.8,2.9,4.1,1.4,Versicolor
+5.3,3.5,1.6,0.2,setosa
+5.2,,1.6,0.3,setosa 
+5.6,2.8,"4,9",1.7,virginica
+6.1,2.7,4.4,null,versicolor
+5.9,0.0,5.1,1.8,Iris-virginica
+4.9,3.5,1.4,0.3,setosa
+4.4,2.8,1.7,0.3,setosa
+5.2,3.5,1.4,0.2,setos
+5.6,2.8,0.0,1.2,versicolor
+4.8,3.3,1.5,nan,setosa
+6.4,2.8,5.6,1.8,virginica
+6.6,2.3,4.0,1.0,versicolor
+6.2,3.2,4.6,1.7,versicolor
+5.4,3.5,1.5,0.3,setosa
+6.1,2.9,4.2,1.5,versicolor
+5.3,3.7,1.7,0.3,setos
+6.6,3.2,4.7,1.4,versicolor
+5.6,99.9,4.2,1.4,Iris Versicolor
+4.4,3.4,1.5,0.2,setosa
+5.4,2.9,3.8,1.2,versicolor
+5.8,2.8,44.0,-,versicolo
+6.6,?,5.3,2.5,virginica
+6.2,2.9,4.5,1.5,versicolor
+7.5,"3,2",6.0,2.2,Iris Virginica
+6.0,2.8,4.1,1.2,Versicolor
+6.6,2.8,4.3,1.3,versicolor
+5.7,3.1,4.4,1.4,versicolor
+7.3,3.2,6.4,2.4, virginica 
+6.5,2.6,5.2,2.4,virginica
+5.3,3.4,1.2,0.2,
+6.1,2.6,3.7,0.9,versicolor 
+4.6,3.1,1.5,0.3,setosa
+4.6,3.1,1.4,0.2, setosa 
+5.5,2.6,3.5,1.0,versicolor
+5.1,3.6,1.6,0.2,Setosa
+4.7,3.3,1.6,0.3,Iris-setosa
+6.7,3.0,5.5,2.1,VIRGINICA
+6.8,2.4,5.8,1.5,Virginica
+5.0,3.6,1.3,0.3,setos
+-,2.8,4.6,1.4,Iris-Versicolor
+6.0,2.8,50.0,1.9, virginica 
+5.1,3.5,1.4,0.4,Iris Setosa
+4.6,3.4,1.3,0.3,setosa
+7.2,3.7,6.2,2.2,virginic
+6.1,2.4,"5,3",1.8,
+4.9,3.5,1.5,0.3,satosa
+7.1,?,6.1,2.4, virginica 
+7.0,2.9,4.8,1.5,Iris Versicolor
+5.3,nan,3.6,1.0,versicolor
+5.3,2.8,4.3,1.5,versicolor
+4.9,2.6,?,0.4,setosa
+6.5,2.7,4.6,1.3,versicolo
+4.9,3.8,1.4,0.2,unknown
+6.0,3.0,4.2,1.4,VERSICOLOR
+5.6,4.6,1.5,0.3,setosa
+5.0,3.2,1.8,0.3,setosa
+6.3,2.5,4.8,1.6,virginica
+6.7,2.9,5.4,1.7,VIRGINICA
+4.8,"3,2",1.4,0.2,Iris Setosa
+6.3,2.7,4.6,1.2,versicolo
+5.4,2.1,"3,6",0.9,Iris-Versicolor
+4.6,3.0,1.6,0.4,setosa
+5.2,3.5,1.5,0.2,satosa
+-,3.3,1.7,0.3,satosa
+4.5,3.1,1.3,0.2,NA
+5.3,3.9,1.1,null,setosa
+4.9,3.5,1.8,0.2,setosa
+4.6,3.1,1.5,0.1,Iris-Setosa
+6.1,2.5,4.9,1.8,virginica
+5.5,3.0,3.9,1.2,versicolor
+5.4,2.7,3.6,1.0,Iris-versicolor
+7.3,2.8,5.7,2.0,virginica
+4.9,3.8,1.2,0.3,setosa
+4.9,3.3,1.6,0.3,Iris-Setosa
+4.8,2.8,1.2,0.1,setosa
+7.7,2.7,6.4,1.6,VIRGINICA
+6.5,2.7,4.8,1.4,Iris-Versicolor
+5.4,3.9,1.5,0.2,SETOSA
+5.3,"3,6",1.5,0.2,setosa
+7.1,3.6,6.2,2.5,virginica
+-,3.1,6.4,2.2,virginica
+5.6,2.4,3.7,1.0,Versicolor
+99.9,3.1,4.6,1.5,versicolor
+4.4,3.4,1.3,0.1,setosa
+5.7,2.6,5.1,1.8,Iris-virginica
+6.4,2.8,5.0,1.4,versicolor
+6.9,3.0,5.8,1.8,virginica
+7.2,3.2,5.8,2.3,Virginica
+6.6,"2,9",4.8,-,Iris Versicolor
+51.0,3.4,1.5,0.2,satosa
+6.8,2.8,5.9,null,Iris-Virginica
+6.3,3.4,,2.2,virginica
+7.5,2.6,5.9,1.9,virginica
+6.8,3.1,47.0,1.6,versicolor
+6.3,3.1,4.7,1.5,versicolor
+999.0,3.4,1.4,0.2,setosa
+5.1,3.8,1.5,0.4,Setosa
+-,2.8,6.5,1.9,virginica
+"5,8",3.2,4.1,1.4,Iris-versicolor
+N/A,3.0,4.5,1.6,versicolor 
+5.3,3.5,1.6,0.4,
+5.6,null,3.8,1.1,versicolor
+6.8,3.1,5.4,2.1,virginica
+4.6,3.0,1.1,0.1,setosa
+6.5,2.9,5.1,1.6,virginica
+5.9,2.9,5.1,2.2,virginica
+5.5,2.7,3.9,1.2,Iris-versicolor
+6.0,3.0,4.0,1.2,versicolor
+5.2,3.3,1.4,0.1,Iris-setosa
+5.7,2.7,4.6,1.4,versicolor
+6.0,2.8,-,1.4,versicolor
+5.1,3.8,1.6,0.2,setosa
+5.5,4.1,1.8,0.4,setos
+6.5,3.2,5.8,1.6,virginica
+5.5,,4.7,1.6,Iris-Virginica
+6.4,3.5,5.6,2.0,virginica
+5.6,4.2,1.6,0.2,setos
+5.3,3.7,1.7,-1.0,satosa
+5.6,2.9,4.7,1.5,Virginica
+6.6,2.9,4.3,1.3,VERSICOLOR
+6.1,3.2,4.7,1.4,versicolo
+6.9,2.9,5.7,1.9,Iris-virginica
+5.0,3.7,1.1 cm,0.1,Iris Setosa
+5.5,2.8,4.0,1.3,VERSICOLOR
+5.0,3.6,1.2,0.1,setosa
+5.3,3.8,1.3,0.3,setosa
+,2.8,"3,8",1.2,Iris-versicolor
+4.6,3.1,"1,6",0.1,setosa
+5.8,2.4,4.4,1.3,VERSICOLOR
+5.2,3.6,1.6,null,Iris Setosa
+"5,5",2.8,4.6,1.5, versicolor 
+6.6,3.2,6.0,2.1,unknown
+6.0,2.7,4.5,1.4,versicolor
+5.9,2.6,4.2,1.3,Iris Versicolor
+6.2,2.7,4.7,1.6,versicolor
+6.2,3.0,5.3,1.9,Virginica
+5.6,2.7,4.3,1.3,versicolor
+4.3,2.7,1.2,0.2,setosa
+6.4,3.0,5.2,2.0, virginica 
+5.2,2.6,3.8,1.2,versicolor
+5.0,3.5,1.3,0.3,NA
+5.9,3.2,4.3,1.4,versicolor
+5.0,3.3,1.6,0.1,satosa
+5.4,2.2,4.4,1.4,Iris Virginica
+5.7,2.5,4.4,1.4,versicolor
+5.8,3.0,3.9,1.2,versicolor
+5.3,3.5,1.4,0.4,Setosa
+6.1,3.1,5.0,2.2,Virginica
+6.9,3.4,5.7,2.1,virginica
+5.6,4.4,1.6,0.5,Iris-Setosa
+5.0,3.4,1.5,0.2,setosa
+7.7,3.2,?,2.2,virginica
+6.6,2.8,6.1,1.7,virginica
+5.8,3.3,4.3,1.4,versicolor
+nan,2.6,"5,8",1.9,virginica
+5.6,3.1,4.5,1.5,VERSICOLOR
+4.4,2.5,1.1,0.2,Iris-Setosa
+5.0,3.5,1.7 cm,0.1,setosa
+5.5,4.0,-,0.4, setosa 
+7.2,2.9,5.7,2.2,virginica
+"6,4",2.9,5.5,1.9,virginica
+5.3,2.5,4.3,1.2,versicolor
+7.1,2.9,5.8,2.4,Iris-Virginica
+4.7,2.9,1.3,0.3,setosa
+8.0,3.2,?,?,virginica
+6.7,2.8,6.1,2.0,VIRGINICA
+5.1,3.1,1.7,0.3,setos
+6.2,2.9,4.3,1.4,versicolor
+7.7,3.3,6.7,"2,0",virginica
+6.0,3.2,4.2,1.4,versicolor
+4.2,3.0,1.4,0.1,Setosa
+5.9,2.8,4.0,nan,Iris Versicolor
+4.4,1.9,3.4,0.9,VERSICOLOR
+5.6,2.4,3.9,1.2,Versicolor
+6.0,2.5,4.2,1.2,versicolor
+7.0,3.1,5.7,2.2,virginica
+5.3,nan,1.4,N/A,setosa
+5.7,2.5,3.7,"1,1",versicolor
+7.1,?,6.1,2.4, virginica 
+5.2,3.8,1.2,N/A,setosa
+null,3.1,4.4,1.4,VERSICOLOR
+4.8,3.3,1.2,0.3,setosa
+4.9,2.5,4.1,999.0,virginica
+6.2,null,4.7,"1,6",versicolor 
+6.8,2.4,5.8,1.5,Virginica
+4.8,3.6,1.5,null,setosa
+4.7,3.4,1.1,0.2,setosa
+5.9,3.1,nan,,versicolor
+7.0,3.0,6.2,1.9,virginica
+50.0,3.4,"2,0",0.2,Iris-setosa
+6.5,3.1,4.9,1.5,versicolor
+6.4,3.2,4.5,1.5,versicolor
+nan,2.9,"5,4",2.0,virginica
+4.5,3.2,1.4,0.3,setos
+7.0,3.0,5.8,1.9,virginica
+5.8,2.5,5.2,1.7,virginica
+6.0,"2,7",4.4,1.2,versicolor
+4.7,3.4,1.4,0.4,Iris-Setosa
+6.7,2.8,4.5,1.6,NA
+7.2,3.1,5.8,1.8,virginica
+4.8,3.3,1.4,0.3,Setosa
+6.3,2.8,5.0,1.4,Versicolor
+5.6,2.6,5.1,1.7, virginica 
+4.9,3.3,1.5,0.3,setosa 
+6.4,2.9,5.1,2.0,virginica
+4.6,2.5,"3,6",1.1, versicolor 
+7.7,3.4,6.6,2.4,virginica
+6.4,2.7,5.3,2.0,virginica
+4.9,3.3,1.3,0.2,Setosa
+8.2,3.1,6.6,nan,Virginica
+-,2.9,5.0,,virginica
+6.1,2.8,4.6,1.5,versicolor
+6.0,2.5,4.0,1.5, versicolor 
+6.7,3.0,?,2.0,virginica
+4.7,2.8,1.7,"0,3",setosa
+5.4,?,1.6,0.3,setosa
+6.0,2.6,4.5,1.3,Iris-versicolor
+6.0,2.9,4.4,1.4,versicolo
+?,3.0,4.5,1.5,versicolor 
+6.6,2.6,5.4,1.8,
+5.3,3.5,1.5,0.3,SETOSA
+4.9,2.9,1.4,0.2, setosa 
+5.2,2.3,3.8,1.1,versicolor
+6.4,2.5,3.9,1.0,Iris Versicolor
+5.7,2.4,4.0,1.3,versicolor
+5.0,2.1,29.0,0.8, versicolor 
+5.9,3.0,4.4,1.4,varsicolor
+4.7,3.3,1.5,0.2,Iris-Setosa
+,3.5,1.8,0.3,setosa
+5.4,3.9,1.3,0.1,setosa
+5.6,4.0,15.0,0.3,Setosa
+5.0,3.2,1.5,0.4,setosa
+5.2,3.6,1.2,0.2,setosa 
+4.6,3.1,1.4,0.3,setosa
+7.8,3.2,6.4,1.9,virginica
+6.0,2.5,3.9,1.2,Versicolor
+6.8,3.5,5.9,1.8,virginic
+5.2,"3,6",1.2,0.2,Setosa
+5.2,2.9,1.2,0.1,setosa
+6.2,3.1,52.0,2.0,Iris-virginica
+4.6,2.7,1.7,0.4,Iris-setosa
+6.0,2.5,4.2,1.1, versicolor 
+6.7,3.4,5.7,1.9,virginica
+5.1,3.2,1.4,0.4,setosa
+6.4,3.6,4.8,2.3,virginica
+6.8,3.3,4.9,1.6,versicolor
+5.1,3.8,1.5,0.2,setosa
+63.0,3.1,4.6,1.4,Iris-versicolor
+4.7,3.2,1.3,0.1,Iris Setosa
+6.3,3.2,4.2,1.3,versicolor
+5.8,2.9,4.0,12.0,unknown
+6.1,3.1,4.1,1.4,versicolor
+5.2,3.7,1.5,0.3,Setosa
+6.4,3.3,5.2,2.4,Iris-Virginica
+6.0,3.2,5.4,2.0,Iris-Virginica
+5.6,3.0,4.1,1.3,versicolor
+7.0,?,6.0,2.4,virginica 
+4.9,3.2,1.5,0.3,setosa
+6.1,2.7,4.5,1.4,versicolor
+5.0,3.4,1.4 cm,1.0,Iris Setosa
+6.0,2.8,4.1,1.2,versicolo
+5.2,3.2,1.4,0.2,setosa 
+4.4,3.0,1.7,0.2,setos
+null,"3,5",5.9,"2,7",virginica 
+6.9,2.5,5.6,1.9,VIRGINICA
+"4,7",3.2,1.2,0.4,setosa
+5.9,2.2,4.6,1.3,Versicolor
+4.9,3.5,1.5,0.3,Iris-Setosa
+7.1,27.0,62.0,2.4,Iris-Virginica
+6.5,3.1,4.2,1.2,versicolor
+6.0,3.0,4.1,1.2,versicolor
+5.8,2.6,4.1,1.5,Versicolor
+6.9,3.0,6.1,2.4,virginica
+5.1,3.4,1.4,0.3,Iris-setosa
+6.4,2.9,4.5,1.2,versicolor 
+nan,3.2,6.2,2.2,virginica
+6.4,2.7,4.8,1.5, versicolor 
+4.9,3.3,1.4,0.4,setosa
+6.8,2.9,4.8,1.4,versicolor
+7.1,3.0,5.1,1.5,Iris-versicolor
+5.4,,3.9,1.4,versicolor
+6.4,2.9,61.0,1.9,virginica
+6.4,2.9,4.4,1.6,versicolor
+5.6,3.1,4.2,1.4,varsicolor
+5.9,3.1,5.1,-1.0,Virginica
+4.7,3.3,1.6,0.2,Setosa
+5.4,2.7,3.4,0.9,versicolor
+5.2,"3,9",,0.3,setosa
+5.2,3.7,1.7,0.5,SETOSA
+6.1,2.8,4.9,1.9,virginica
+7.0,3.2,5.7,19.0,Iris-Virginica
+7.3,3.3,6.1,2.1,virginica
+7.0,2.6,5.9,2.2,virginica
+5.6,2.3,-5.2,1.5,virginica
+7.9,3.4,6.8,2.3,Iris Virginica
+-5.2,2.6,4.4,1.4, versicolor 
+5.4,3.8,1.6,0.3,setosa
+6.5,2.8,5.7,2.2, virginica 
+7.7,"3,4",6.0,1.8,virginica
+5.7,2.8,44.0,1.4,Iris-versicolor
+?,3.2,1.5,0.2,Iris-Setosa
+6.2,2.9,4.6,1.5,versicolor
+6.0,2.8,"3,8",1.3,versicolor
+4.7,3.7,1.3,0.2,SETOSA
+6.4,29.0,5.6,1.6,virginic
+null,3.0,6.4,2.6,Virginica
+5.1,3.6,1.3,0.4,setosa
+6.2,23.0,3.8,1.2,Versicolor
+5.9,2.3,3.5,1.0,Versicolor
+5.8,2.5,4.6,2.2,VIRGINICA
+6.1,2.6,5.2,1.8,Iris-Virginica
+5.4,3.8,1.2,0.1,Iris Setosa
+5.2,3.7,1.5,0.5,setosa 
+7.3,3.5,6.1,2.0,virginica
+6.5,3.1,5.6,2.2,Iris Virginica
+6.9,3.1,5.8,"2,3",virginica
+5.2,3.6,1.4,0.3,setosa
+5.9,4.0,1.4,0.4,setosa
+"6,7",2.7,6.1,2.2,Iris-Virginica
+4.9,3.3,1.4,0.3,setosa
+6.3,3.4,5.7,2.7,virginica
+7.7,3.4,5.9,2.1,
+5.5,3.9,1.4,0.2,setosa
+4.9,3.4,1.5,999.0,Iris Setosa
+8.5,?,7.3,2.4,Iris Virginica
+5.5,2.6,4.9,N/A,virginica
+5.9,3.1,4.8,1.7,virginica
+?,3.5,6.3,2.4,virginica
+6.1,3.2,4.3,1.4,versicolor
+7.1,3.4,5.9,2.2,
+4.4,2.7,1.4,0.1, setosa 
+6.5,3.1,3.8,1.1,varsicolor
+4.8,3.2,1.3,0.3,setosa
+5.0,3.4,1.7,0.5,setosa
+5.7,2.8,5.2,2.0,virginica
+6.3,2.8,4.2,1.3,Versicolor
+6.7,3.4,5.6,2.2,VIRGINICA
+7.1,2.9,5.2,999.0,versicolor
+6.7,3.0,5.9,2.1,Iris-virginica
+5.3,2.1,3.7,1.0,Versicolor
+6.7,3.1,5.3,1.9,virginica 
+5.5,4.0,"1,5",0.4,setosa
+5.9,2.5,5.0,"2,2",virginica
+4.9,3.5,1.4,0.2,setosa
+6.0,2.5,4.1,1.1,versicolor
+,2.8,1.3,-,setosa
+6.1,2.7,4.6,1.5,versicolor
+6.1,3.2,4.7,1.4,varsicolor
+5.2,3.4,1.8,0.2, setosa 
+7.3,3.1,6.0,2.6,virginica
+6.9,2.9,4.8,1.2,varsicolor
+7.5,N/A,5.9,1.7,VIRGINICA
+5.6,2.8,3.8,11.0,versicolor
+4.7,3.5,1.4,0.2,setosa
+4.5,2.4,3.2,1.1,versicolor
+6.5,2.9,5.3,2.1,virginica
+5.1,3.5,1.2,0.2,satosa
+6.2,2.7,4.7,1.2,Iris-versicolor
+5.2,3.4,1.3,0.2,setosa 
+5.8,3.0,5.0,2.1,virginica
+5.2,3.8,1.6,0.3,setosa
+6.6,2.9,5.5,2.0,virginica
+6.1,2.3,4.7,1.5,versicolo
+6.3,"3,4",6.0,2.3,virginica 
+5.5,2.7,4.0,1.4,versicolor
+5.2,3.3,1.6,0.3,Setosa
+6.1,2.7,5.2,1.6,virginica
+7.3,3.2,6.2,2.1,Iris-virginica
+4.8,3.3,1.5 cm,-,setosa 
+5.4,2.3,3.8,1.2,versicolor
+5.2,3.6,1.5,0.2,Setosa
+?,3.4,6.3,2.7,virginica
+6.9,2.8,4.7,1.4,versicolor 
+"5,7",2.2,3.7,1.0,versicolor
+4.8,3.2,1.5,0.4,setosa
+6.1,4.4,1.2,0.3,setosa
+5.6,2.3,4.2,1.3,Iris Versicolor
+5.6,2.9,4.4,1.4,versicolor
+5.5,2.3,3.6,1.1,Iris-Versicolor
+6.0,2.5,4.9,1.6,virginica
+5.0,"2,3",2.9,0.9, versicolor 
+6.0,3.1,4.4,1.3,versicolor
+6.0,2.7,4.4,1.4,versicolor 
+5.9,2.8,4.9,2.1,virginica
+5.7,3.7,1.3,0.3,setosa
+6.2,2.7,"4,4",1.4,versicolor
+7.0,2.8,6.1,2.0,virginica
+6.0,2.8,4.0,1.2,versicolor
+4.8,-1.0,1.3,0.2,setosa
+7.1,3.3,5.6,2.7,virginica
+4.7,3.9,1.6,0.2,setosa
+5.1,3.1,1.6,0.3,setosa
+5.8,2.9,5.3,nan,VIRGINICA
+7.3,3.1,6.4,1.7,virginic
+5.1,3.3,1.4,0.1,SETOSA
+"6,1",2.6,4.9,1.9,virginica
+5.3,2.5,4.1,1.2,versicolor
+6.6,3.1,?,1.5,versicolor
+5.1,3.1,1.1,0.1,setosa
+5.8,3.0,4.0,1.3,versicolor 
+N/A,2.8,1.4,0.4,Iris Setosa
+6.1,2.7,3.8,1.2,versicolor
+5.8,2.4,4.4,1.6, virginica 
+6.0,3.2,4.8,2.0,virginica
+5.6,2.5,4.2,1.3,versicolor
+6.8,3.2,5.1,1.7,versicolor
+5.4,3.2,4.0,1.4,versicolor
+6.6,2.8,4.5,1.4,versicolor
+6.3,2.3,5.3,1.8,virginica
+4.9,3.2,1.4,0.4,setosa
+5.7,3.2,4.2,1.7,VERSICOLOR
+7.3,3.0,5.8,2.0,virginica 
+5.2,2.8,3.9,1.0,versicolor
+5.9,2.6,4.2,1.4,versicolor
+7.2,3.2,5.1,1.5,Iris-versicolor
+6.4,2.9,5.5,2.0,Iris-virginica
+5.7,2.5,3.7,1.2,versicolor
+4.6,3.3,1.6,0.3,setosa
+7.3,2.8,6.1,1.9,virginica
+6.3,3.4,4.6,1.4,varsicolor
+6.8,3.1,5.3,1.9, virginica 
+6.9,3.1,5.5,2.2,virginica
+5.0,2.4,3.5,1.0,versicolor
+5.7,2.3,4.4,1.2,versicolor
+6.2,3.3,5.5,2.2,virginica
+6.9,3.0,5.7,2.3,virginic
+5.1,3.1,999.0,0.1,setosa
+5.9,2.9,4.3,1.2,versicolor
+4.7,3.3,1.3,0.2,setos
+5.6,3.9,1.7,0.2,setosa
+4.9,3.2,1.7,0.2,Iris-setosa
+5.1,3.7,1.7,0.4,Iris Setosa
+4.8,3.1,"1,3",0.2,SETOSA
+5.2,3.6,1.8,0.3,setos
+5.6,3.1,4.1,1.3,Iris-Versicolor
+null,3.1,6.5,1.7,virginica
+5.0,3.7,null,0.2,setosa
+5.3,4.1,1.5,0.4,setosa
+6.0,2.7,4.2,1.3,
+6.3,2.9,4.4,1.4,Versicolor
+6.2,3.1,4.9,1.8,Iris-Virginica
+5.8,3.1,4.6,1.5,varsicolor
+5.9,3.0,4.4,1.5,versicolor
+6.7,2.9,5.4,2.0,Iris-Virginica
+5.0,3.7,1.2,0.2,setosa
+5.6,2.7,3.9,1.2,versicolor
+5.1,2.5,4.1,"1,7",virginica
+6.6,2.4,5.5,?,Iris-Virginica
+N/A,2.7,4.0,1.1,versicolor
+4.8,3.5,1.4,0.3,setosa 
+5.1,3.8,1.2,-1.0,setosa
+?,3.3,6.2,2.4,virginic
+4.7,3.2,1.2,"0,2",setosa
+5.9,3.1,4.5,1.6,versicolor
+6.7,2.2,?,1.5,virginic
+5.8,2.6,4.1,1.2,versicolor
+6.1,3.4,4.7,1.6,versicolor
+5.5,null,4.8,1.6,virginica
+5.6,4.2,nan,0.2,Iris-setosa
+5.4,2.2,3.6,1.0,versicolor
+5.8,2.8,4.1,1.3,versicolor
+6.5,2.7,5.7,1.7,virginica
+5.8,2.7,5.1,1.9,Iris-virginica
+7.1,2.8,5.6,1.8,virginica
+5.7,28.0,4.1,1.5,Versicolor
+6.3,2.7,3.9,1.2,varsicolor
+5.2,2.1,3.5,1.0,versicolor 
+6.6,3.0,5.0,1.8,virginica
+4.7,2.9,1.2,0.2,setosa
+4.5,2.5,1.3,0.2,Iris-Setosa
+5.1,3.4,1.4,0.2,Iris Setosa
+4.5,3.3,1.6,0.4,setosa
+6.3,2.9,55.0,2.0,virginica
+5.8,4.0,99.9,0.3,Iris-Setosa
+4.9,3.5,1.6,null,setosa
+5.2,2.5,3.6,1.2,Iris-versicolor
+N/A,3.2,6.3,2.5,virginica
+5.3,2.2,3.8,1.0,varsicolor
+5.0,3.3,1.7,0.2, setosa 
+5.2,3.7,1.5,0.5,Setosa
+4.8,3.3,1.7,0.4, setosa 
+6.7,3.4,5.6,2.3,virginica
+"5,7",3.0,43.0,1.4,versicolor
+5.1,3.9,1.3,0.2,Iris Setosa
+5.6,2.9,4.4,1.3,versicolor
+5.5,3.7,1.4,0.2,setosa
+5.6,4.2,?,0.4,setosa
+6.3,2.8,4.2,1.1,Iris-Versicolor
+6.3,3.1,5.0,1.7,versicolor
+5.9,2.9,3.7,10.0,versicolor
+5.0,3.8,1.6 cm,?,setosa 
+6.2,2.9,4.6,1.3,Iris-Versicolor
+7.4,3.5,6.5,2.7,virginica
+5.7,2.6,4.0,1.4,versicolor
+5.4,3.6,1.4,0.3,setosa
+6.9,2.8,5.8,2.4,virginica
+"4,9",3.3,1.8,0.3,Setosa
+7.0,3.5,5.4,2.0,virginica
+5.2,3.3,1.6,0.3,satosa
+6.5,3.0,-1.0,1.4,Iris Versicolor
+7.6,3.4,5.6,1.9,virginica
+7.3,2.9,6.5,2.3,virginica
+N/A,2.4,4.0,1.1,Iris Versicolor
+7.0,2.7,5.6,1.9,Iris Virginica
+6.9,3.1,6.1,1.9,virginica
+6.5,3.4,-,1.3,versicolor
+6.1,2.6,4.3,1.3,varsicolor
+,3.2,4.5,1.6,versicolor
+5.0,3.6,1.5,0.2,setosa
+5.3,2.9,3.9,1.3, versicolor 
+5.0,3.5,999.0,0.1,Iris-setosa
+6.3,2.5,5.3,2.0,virginica
+6.0,2.3,4.3,-,Iris Versicolor
+5.6,2.6,3.9,1.3,varsicolor
+6.5,2.8,5.7,2.0,virginica
+5.8,3.8,1.5,0.2,setosa 
+5.9,2.7,4.1,1.3,versicolo
+4.8,3.4,-,0.2,Iris-setosa
+4.9,3.1,1.6,0.2, setosa 
+6.9,3.1,5.5,2.1, virginica 
+6.5,2.9,5.9,1.8,Iris Virginica
+6.1,2.7,5.1,1.7,virginica
+6.1,3.4,4.2,1.4,Versicolor
+6.5,2.8,4.2,1.3,versicolor
+999.0,3.2,4.4,1.4,versicolor
+6.9,3.4,5.8,2.5,virginica
+5.7,3.3,5.2,1.9,VIRGINICA
+4.6,2.9,1.2,"0,2",setosa
+5.7,2.6,4.3,1.7,virginica
+5.9,3.1,5.6,2.1, virginica 
+null,3.1,5.0,1.6,versicolor
+4.6,2.6,1.3,0.1,satosa
+4.9,3.2,1.6,0.2,setosa
+6.5,"3,1",4.2,1.5,versicolor
+4.9,3.5,1.4,0.1,setosa
+6.1,2.3,4.0,1.3,versicolo
+5.4,3.8,1.5,0.1,Iris-Setosa
+50.0,2.0,3.7,0.8,Iris-Versicolor
+6.5,3.0,5.5,2.1,Iris-Virginica
+5.9,3.0,5.2,1.8,VIRGINICA
+6.1,2.7,4.5,null,versicolor
+5.4,3.3,1.7 cm,"0,4",Iris Setosa
+6.1,3.2,4.3,1.3,versicolor 
+6.2,2.9,5.2,1.9,virginica
+4.7,3.1,1.7,0.3,satosa
+"5,7",3.9,1.8,null,setosa
+5.2,2.2,3.3,0.9,Versicolor
+4.9,33.0,1.6,0.3,setosa
+5.1,3.5,1.5,0.2,setosa
+6.4,2.9,4.5,null,versicolor 
+4.3,2.5,1.3,0.2,
+5.6,2.6,-1.0,1.2,versicolor 
+N/A,3.2,4.8,1.5,Versicolor
+5.5,2.6,5.0,1.4,Versicolor
+8.1,3.5,6.7,2.5,virginica
+5.8,3.3,4.2,1.5,VERSICOLOR
+6.3,2.7,4.3,1.4,versicolor
+5.8,2.7,4.3,1.5,versicolor
+"6,5",2.9,5.5,1.8,virginica
+6.7,2.7,4.9,1.5,versicolo
+6.2,2.8,4.4,1.2,Iris-versicolor
+7.3,3.1,6.2,1.9,VIRGINICA
+4.1,2.9,1.3,0.4,setosa
+5.0,3.4,1.6,0.2,SETOSA
+7.9,3.3,6.5,2.3,Iris-Virginica
+5.8,2.6,4.4,1.5,versicolor
+5.8,2.9,4.4,null,versicolor
+5.3,2.2,3.8,0.9,versicolor
+5.7,2.4,4.1,1.3,Iris-Versicolor
+7.2,3.3,5.9,2.0,virginica
+5.4,3.4,1.4,0.2,setosa
+?,3.2,6.1,2.3,virginica
+66.0,2.7,4.5,1.4, versicolor 
+5.0,3.8,1.6,0.1,setosa
+4.7,3.1,1.6,0.2,Iris Setosa
+6.7,3.0,5.9,2.0,virginica
+5.7,2.2,5.0,1.7,Iris-Virginica
+4.8,3.1,1.4,0.2,setosa
+6.5,2.7,4.8,1.5,versicolor
+5.8,2.5,4.3,1.2,varsicolor
+4.5,2.9,1.2,0.3,setosa 
+7.5,3.5,6.4,2.6,virginica
+5.7,3.2,4.7,1.6,versicolor
+"4,3",3.4,1.3,0.2,Iris-setosa
+6.9,3.1,5.8,1.9,Iris-virginica
+5.0,3.8,"1,5",0.3,setosa
+6.8,3.1,5.4,1.9,virginica
+7.3,3.9,52.0,1.9,versicolor
+-,2.4,3.3,0.9,versicolor
+5.9,2.4,4.3,1.2,VERSICOLOR
+6.1,3.0,4.5,1.6,VERSICOLOR
+5.4,3.5,?,0.4,SETOSA
+4.6,3.1,1.3,0.2,setosa
+5.0,3.3,1.5,0.3,setosa
+6.5,3.1,nan,2.1,NA
+5.7,3.1,4.2,1.1,VERSICOLOR
+5.6,2.8,5.3,2.1,Iris-virginica
+4.9,3.8,1.3,0.2,setosa
+5.0,2.6,3.8,1.2,Iris-Versicolor
+6.1,2.7,5.2,1.6,virginica
+5.0,3.5,1.4,0.3,setosa
+4.7,30.0,1.3,0.1,setosa
+5.8,2.7,4.4,1.5,versicolor
+4.5,"3,5",14.0,0.4,Iris-Setosa
+6.0,2.4,4.5,1.2, versicolor 
+7.0,,5.9,2.2,virginica
+4.6,3.1,1.3,0.2,setosa
+5.5,3.7,1.1,0.3,setosa
+5.9,2.2,5.5,2.2,Iris-virginica
+5.0,3.5,1.2 cm,0.3,setosa
+5.4,2.8,3.4,1.1,versicolor
+7.0,2.5,58.0,1.7,virginica
+6.8,N/A,6.0,2.1,virginica
+5.9,"2,3",5.2,1.6,virginica
+nan,999.0,,0.1,setosa
+7.7,3.4,6.6,2.6,Iris-Virginica
+7.1,2.6,6.0,2.3,Iris-virginica
+6.0,2.9,3.9,"1,1",Iris-Versicolor
+5.1,3.3,1.4,0.4,setosa
+5.6,3.4,1.8,0.4,setosa
+4.6,2.8,1.4,0.3,Setosa
+6.2,3.2,5.0,1.5,versicolor
+-,2.7,5.8,1.3,virginica
+6.3,2.9,5.1,2.1,Iris-Virginica
+6.0,2.5,5.5,1.8,virginica
+-5.2,2.3,1.2,0.2,Iris Setosa
+6.4,3.2,nan,2.4,virginic
+5.3,"2,5",3.5,1.1,varsicolor
+5.0,3.2,?,0.3,Setosa
+6.5,2.9,5.8,1.7,virginica
+4.7,3.5,,0.2,setosa
+6.6,3.2,5.4,2.2,virginic
+6.3,2.7,5.4,1.9,virginica
+6.9,28.0,6.3,1.5,virginica
+5.5,3.0,4.6,1.5,Iris-versicolor
+5.4,3.8,1.2,0.1,Iris Setosa
+5.1,3.1,1.9,0.2,SETOSA
+6.7,3.3,5.5,22.0,virginica 
+4.3,3.3,1.1,0.3,setosa
+6.6,2.9,4.8,1.4,NA
+5.7,4.1,-,0.2, setosa 
+7.4,2.9,6.6,1.9,Iris Virginica
+5.0,3.3,1.2,0.1,setosa
+5.7,4.1,-,0.2, setosa 
+5.6,4.3,1.7,0.3,setosa
+7.4,3.6,6.0,1.9,virginica
+6.4,2.7,5.9,1.9,virginica
+4.5,3.2,1.1,0.1,Iris-Setosa
+7.0,3.1,nan,1.6,virginica
+5.9,2.4,3.7,1.2,versicolor
+5.2,2.7,N/A,1.1,versicolor
+5.7,2.7,4.3,1.4,versicolor
+4.7,3.0,1.7,0.1,Iris-setosa
+5.9,2.8,4.9,2.1,Iris-virginica
+4.9,3.4,1.3,999.0,satosa
+5.4,2.4,3.4,0.9,versicolor
+null,3.2,4.8,1.3,versicolor
+6.1,3.0,5.4,1.9,Iris-virginica
+5.7,2.9,4.4,1.5,versicolor
+5.1,3.1,1.6,0.2,Iris Setosa
+7.3,3.5,5.9,2.5,virginica
+5.1,3.3,1.4,2.0,setosa
+5.2,2.2,3.5,1.0,versicolor
+6.0,2.8,4.5,1.6,versicolor
+?,4.1,1.5,0.2,Setosa
+5.8,?,1.5,0.3, setosa 
+5.5,2.5,3.8,1.1,versicolor
+6.8,2.7,6.0,2.4,virginica
+5.9,2.8,4.0,1.2,versicolor
+7.0,2.9,5.5,2.3,unknown
+5.7,2.8,44.0,1.4,Iris-versicolor
+4.8,3.3,1.5,0.1,setosa
+6.3,2.6,5.1,1.9,Virginica
+?,2.7,4.8,1.4,versicolor
+5.7,2.5,4.0,13.0,Iris-Versicolor
+null,3.5,5.8,1.8,versicolor
+5.6,2.8,4.7,1.7,Iris-virginica
+4.2,2.9,"1,3",0.2,setos
+4.7,2.6,3.4,1.2,versicolor 
+5.9,3.0,4.1,1.4,versicolor
+-,2.9,4.2,1.3,varsicolor
+5.2,3.0,3.8,1.3, versicolor 
+5.9,2.8,4.7,2.0,virginica
+4.9,2.6,3.5,1.4,versicolor
+6.7,nan,5.9,2.0,virginica
+5.7,3.1,4.3,1.4,versicolor 
